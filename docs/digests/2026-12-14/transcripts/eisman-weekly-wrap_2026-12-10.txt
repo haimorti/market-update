@@ -1,0 +1,448 @@
+[0:00] As expected, the Fed raised rates by 25 basis points this week.
+[0:03] What was a bit of a surprise was that the Fed predicted two or three more rate increases in 2027.
+[0:09] And that could have very broad implications.
+[0:12] N-Scale is pausing further construction of an AI data center for Anthropic.
+[0:17] And this shows how much credit conditions have tightened for the entire AI complex.
+[0:21] The era of cheap money is over.
+[0:24] Adobe, the software company, reported,
+[0:26] The stock is down over 40% this year because of fears of the SaaS-pocalypse.
+[0:30] We could be in the midst of a massive regime change for investing.
+[0:34] This anything-and-everything-goes era is ending.
+[0:37] And we will be entering a world of less speculation, more stock picking, and even a resurgence in shorting stocks.
+[0:44] I'm going to describe the origins of this regime and touch on as many ramifications as I can.
+[0:50] Hi, this is Steve Eisman and this is the Weekly Wrap.
+[1:02] This is for the week ending Friday, December 11, but recorded Thursday night, December 10.
+[1:08] A little housekeeping.
+[1:09] Next Friday, December 18th, will be the last wrap for the year.
+[1:13] We will take off the week of Christmas and the week of New Year's.
+[1:17] We will, however, post our usual Monday and Wednesday interviews.
+[1:21] On Wednesday, December 9, on our premium subscription service,
+[1:25] we posted an interview with recurring guests Jason Trenert and Chris Verone of Strategas.
+[1:29] We discussed the incredible market moves, the AI debate, the fears that could take down the market,
+[1:34] and just about everything else.
+[1:36] And on Wednesday, December 16th, also on our premium subscription service,
+[1:41] we will post an interview with Meredith Whitney.
+[1:43] Now, Meredith was the bank analyst who predicted that Citigroup would cut its dividend in 2007.
+[1:49] It was a big call.
+[1:51] Today, she publishes research mostly on the health of the consumer and housing market,
+[1:56] and that is what we discussed.
+[1:57] So, hope you tune in.
+[1:58] On this week's wrap, we will discuss.
+[2:01] Number one, the Fed raised rates again, and that could have very broad implications.
+[2:07] Number two, Nscale, a neocloud, paused construction of an AI data center because of lack of financing.
+[2:15] Three, the demise of the SpaceX Tesla merger.
+[2:18] Four, Adobe and Toll Brothers reported.
+[2:21] Five, the growth in corporate debt because of AI CapEx.
+[2:25] Six, some thoughts about the Jensen-Wang congressional testimony.
+[2:30] And number seven, which is what we will spend most of our time on, paradigm shift.
+[2:35] Is the investment world shifting from a heavily speculative regime to a less speculative regime?
+[2:41] Now, let's get started.
+[2:43] As expected, the Fed raised rates by 25 basis points this week.
+[2:46] What was a bit of a surprise was that the Fed predicted two or three more rate increases in 2027.
+[2:53] The near-term implications of one rate increase are, of course, just not that important.
+[2:58] But it does appear that an inflation hawk now sits in the Fed chairman's chair,
+[3:03] and that has potentially very broad implications.
+[3:06] At the press conference, Chairman Walsh said something that could be the harbinger for an entirely new investing regime.
+[3:14] He said, and I quote,
+[3:16] Wall Street likes cheap money.
+[3:19] Main Street needs stable money, unquote.
+[3:22] Stable money implies lower inflation.
+[3:25] For the first time in a long time, we have a Fed chairman who prefers Main Street to Wall Street.
+[3:30] Shocking.
+[3:31] Walsh is not a fan of cheap money.
+[3:33] That is why the current market correction, which we are all experiencing,
+[3:37] which many market commentators attribute to the Fed tightening,
+[3:41] and thereby creating tighter credit conditions,
+[3:44] might have a greater significance.
+[3:46] It could mean the beginning of a new investment regime,
+[3:49] and I will be exploring just that later on in this wrap.
+[3:53] In AI land, there was some important news from one of the neoclouds,
+[3:57] and that news was not good.
+[3:58] N-Scale announced that it is pausing further construction of an AI data center for Anthropic.
+[4:05] N-Scale does not have financing right now to continue construction,
+[4:10] and this shows how much credit conditions have tightened for the entire AI complex.
+[4:14] The era of cheap money is over.
+[4:17] The big news from early this week was the termination of merger discussions between Tesla and SpaceX.
+[4:22] They could not reach a valuation for Tesla.
+[4:25] Frankly, I'm surprised.
+[4:26] Despite the creation of independent committees, in the end, Musk was negotiating with himself.
+[4:31] So I wonder how he argued with himself.
+[4:33] Must have been an interesting conversation.
+[4:35] Seems strange.
+[4:36] Anyway, Tesla was down pretty big on this news.
+[4:39] Adobe, the software company, reported this week.
+[4:42] Adobe is an iconic software company,
+[4:44] but the stock is down over 40% this year because of fears of the SaaS-pocalypse.
+[4:48] Those fears are particularly prevalent for Adobe,
+[4:51] given that someone recreated Adobe's entire suite of products using AI and did so for free.
+[4:58] Adobe did not help its case with its earnings report.
+[5:01] EPS of $6.38 was up 16% versus last year, and that's fine.
+[5:07] But, and this is the key,
+[5:09] the guide for fiscal 2027 was very disappointing.
+[5:13] Management provided revenue guidance of $28 billion,
+[5:17] well below consensus of $29 billion for the next fiscal year.
+[5:20] The revenue outlook implies 5% year-over-year growth,
+[5:25] but that includes a $520 million benefit from an extra week next year versus last year,
+[5:33] or only 3% revenue growth without that week.
+[5:37] That is a meaningful deceleration from the 12% revenue growth in fiscal 26.
+[5:43] 12% down to 3%.
+[5:45] Management attributes a slowdown to increased scrutiny of software spending by enterprises,
+[5:50] as they focus more on AI.
+[5:52] Nevertheless, that is quite a revenue growth slowdown,
+[5:55] which many will attribute to the, wait for it, SaaS-pocalypse.
+[6:00] Adobe was down on Thursday and seems headed lower,
+[6:03] even though the PE multiple is now only, get this, seven times.
+[6:07] I want to take a few minutes to talk about mental health.
+[6:11] Mental health is very important to me because it has affected my family personally,
+[6:15] and I strongly believe we all need to talk about it.
+[6:19] I'm joined today by my daughter, Dani,
+[6:21] who is the founder and head of school at The Gamut School,
+[6:25] a nonprofit school here in New York City.
+[6:28] The Gamut School is the first school where teaching emotional intelligence
+[6:32] and mental health is not an extra.
+[6:34] It's a core subject.
+[6:36] Thanks, Dad.
+[6:37] Growing up, I struggled with my own mental health.
+[6:40] I know how difficult it can be to navigate school while struggling emotionally.
+[6:44] I received the right support, and dialectical behavior therapy, DBT, helped me the most.
+[6:50] That's why I started The Gamut School, to help kids like me.
+[6:53] DBT teaches people tangible skills to manage their emotions,
+[6:57] navigate relationships, tolerate distress, and cope with life's challenges.
+[7:03] These are skills that I use every day.
+[7:05] And having experienced this from the perspective of a parent,
+[7:08] I know how difficult it can be to find the right resources for your child.
+[7:13] So many families struggle with emotional challenges and don't know where to turn.
+[7:17] Yes.
+[7:18] That's why I started Gamut.
+[7:20] There are so many bright and capable children
+[7:22] whose mental health challenges get in the way of their ability to succeed in a traditional school setting.
+[7:29] I created a school where students don't have to choose between prioritizing their mental health
+[7:34] or receiving a high-quality education.
+[7:37] Since opening in 2025, we've seen firsthand how transformative our approach is for our students and families.
+[7:44] It bothers me that there's a stigma surrounding mental health.
+[7:48] This affects everybody.
+[7:49] The more openly we talk about it, the easier it will become for people to seek help.
+[7:55] Part of our mission at Gamut is to raise awareness about mental health and DBT
+[7:59] and change the way we all think about supporting children in schools.
+[8:03] You know, I have received some comments asking me what causes I support.
+[8:07] So in the spirit of the holiday season and December being the month of giving,
+[8:11] we'd like to ask our Playbook audience to consider making a donation to The Gamut School.
+[8:17] Donating to The Gamut School will allow children who can't afford it
+[8:20] to receive the support and education they deserve.
+[8:24] You can learn more about The Gamut School and make a donation by using the link in the description below
+[8:29] or going to gamutschool.org forward slash support dash us.
+[8:34] That's gamutschool.org forward slash support dash us.
+[8:39] Thank you, Dad.
+[8:41] Every donation is appreciated and makes a difference.
+[8:49] There was some interesting news in the debt world.
+[8:51] The total of investment-grade corporate debt reached $8.2 trillion,
+[8:56] surpassing mortgage-backed securities, which are at $8.1 trillion.
+[9:00] The explosion in corporate debt shows how AI's capital needs have become insatiable,
+[9:05] potentially leaving investors less room to buy treasuries.
+[9:09] In a way, the rise of AI debt and its crowning out effect is contributing to higher borrowing costs
+[9:15] for the U.S. government and homeowners, who are getting squeezed by mortgage rates above 7%.
+[9:20] The homebuilder Toll Brothers reported.
+[9:23] Now, Toll is a high-end builder, so its results have held up better than its competitors,
+[9:28] but still, these results were not great.
+[9:30] EPS of $4.11 versus $4.58 last year, so down 11%,
+[9:35] and also a miss versus expectations of $4.86.
+[9:39] Revenue was actually up 6%.
+[9:41] More importantly, it sees home deliveries of $8,500 to $9,500 versus the estimate of $10,535.
+[9:51] The housing market is locked, we've said this many times before, and no one is immune.
+[9:56] The big news of last week was the testimony of Jensen Wang in front of Congress and the Senate.
+[10:00] The House Foreign Affairs and China Select Committees released a 253-page transcript of Jensen Wang's
+[10:08] December 1 closed-door interview.
+[10:10] A few points.
+[10:12] Wang said,
+[10:12] I do not recall 138 times, and I don't know 122 times.
+[10:17] Wang also no longer denies that GPUs are getting to China.
+[10:21] And not surprising is that the president and Lutnik are the primary contacts in the administration for Wang.
+[10:26] That is worth dwelling on.
+[10:28] The president is one of the two primary contacts for the CEO of NVIDIA.
+[10:32] This is old-school presidential politing, and I will point out the obvious,
+[10:36] which is that for the president to be that involved in keeping Wang in place,
+[10:40] the information he was given prior to inserting himself must be pretty good, pretty astonishing.
+[10:45] I am assuming much of this will continue to be revealed.
+[10:49] Wang was back on the Hill this week, Thursday, December 10,
+[10:53] for a closed-door classified session with the Full House Intelligence Committee
+[10:57] and Commerce Secretary Lutnik appears in a public hearing before the Senate Banking Committee next Thursday, the 17th.
+[11:04] I expect fireworks for Lutnik's testimony.
+[11:07] NVIDIA's stock is under extreme pressure as the information continues to dribble out.
+[11:12] The bottom can't be predicted yet.
+[11:15] What's my takeaway from all this?
+[11:17] Given all the noise, it's not surprising that many commentators are calling for Wang's head
+[11:21] and demanding he resign again or be pushed out again.
+[11:26] Count me a skeptic.
+[11:27] I remember during the GFC, many commentators called for the indictment of Wall Street executives.
+[11:34] I was one of them.
+[11:35] In fact, the Financial Crisis Commission was so sure that crimes of fraud were committed
+[11:40] that they referred specific matters officially to the Justice Department.
+[11:45] And what happened?
+[11:47] Nothing.
+[11:47] Not only were there no indictments, the Justice Department didn't even investigate.
+[11:52] What a tragedy.
+[11:53] It proved that there are two systems of justice.
+[11:56] More often than not, the rich are treated differently from the poor.
+[12:00] Given that President Trump forced NVIDIA's board to reinstate Wang,
+[12:04] I just don't believe that the Justice Department will investigate Jensen Wang.
+[12:09] Yes, Congress will investigate and make noise,
+[12:11] and that will probably tighten restrictions on semiconductor sales to China,
+[12:15] but I think that's going to be about it.
+[12:17] NVIDIA's 10Q was finally released this week.
+[12:20] The delay was related to a lack of appropriate governance and procedures.
+[12:24] I'd be more concerned if it was about the company's financials, but those were unchanged.
+[12:29] Moving on.
+[12:30] This week, I want to discuss a very broad topic.
+[12:33] It's something I've been mulling over for a while.
+[12:35] It's early in my thinking.
+[12:37] I don't have the whole thing nailed down,
+[12:39] but it's potentially so important that I want to begin the process of thinking it through,
+[12:43] and I'd appreciate any ideas or feedback from my viewers.
+[12:46] The idea is that we could be in the midst of a massive regime change for investing.
+[12:52] We may be moving from an almost 20-year period of cheap money,
+[12:57] and the government backstopping markets,
+[12:59] thereby creating a massive bull market in virtually every asset class.
+[13:03] It's a regime that created a billionaire class,
+[13:06] and magnified the divide between the haves and have-nots.
+[13:09] It's made many people beyond wealthy,
+[13:12] and more people living at the bottom of the K.
+[13:14] It has led to speculative fever,
+[13:16] where betting on just about anything and everything,
+[13:19] through companies like Calci,
+[13:21] has become normalized into everyday life.
+[13:23] If I'm right,
+[13:25] this anything-and-everything-goes era,
+[13:27] which is kind of reminiscent of the 1920s,
+[13:30] is ending,
+[13:30] and we will be entering a world of less speculation,
+[13:34] more stock picking,
+[13:36] and even a resurgence in shorting stocks.
+[13:39] This is a big idea,
+[13:40] and its ramifications are broad,
+[13:42] and I'm just starting to think it all through.
+[13:45] If I had to quickly summarize the investment era we are in,
+[13:48] I'd say it began at the tail end of the financial crisis.
+[13:52] I'm actually going to give its starting date,
+[13:54] March 3rd, 2009.
+[13:57] You'll see why in a second.
+[13:58] The actions of the Federal Reserve,
+[14:00] which I will describe,
+[14:01] created a free-money, liquidity-fueled bull market
+[14:04] that encompassed most asset classes,
+[14:07] from public equities to private equity to venture capital,
+[14:11] and to a whole host of speculative asset classes like crypto.
+[14:15] It destroyed the ability of hedge funds to short stocks to such a degree
+[14:19] that many famous short sellers just gave up.
+[14:22] The regime I'm going to describe does not explain everything.
+[14:25] It does not explain technological innovation,
+[14:28] nor does it really touch on how dynamic the U.S. economy has become.
+[14:32] But it does explain the speculative nature of the post-GFC era.
+[14:38] So in this wrap, I'm going to describe the origins of this regime
+[14:41] and touch on as many ramifications as I can.
+[14:45] And then I'll speculate why I think the regime could be ending
+[14:48] and what that will mean for investing in the future.
+[14:51] The origin of this speculative investing regime started on March 3rd, 2009.
+[14:56] Back then, the U.S. was still in the throes of the GFC.
+[15:00] I remember it well.
+[15:01] The famous bank stress test results were still two months away.
+[15:06] The fixed income markets were completely shut down.
+[15:08] To get fixed income markets going again,
+[15:11] the Fed announced a targeted program nicknamed TALF,
+[15:15] Term Asset-Backed Securities Loan Facility, T-A-L-F.
+[15:20] TALF provided financing to private investors to buy newly issued asset-backed securities.
+[15:27] To put it bluntly, the Federal Reserve gave very cheap funding to hedge funds
+[15:32] and asset managers to buy asset-backed securities.
+[15:36] Someone I knew who traded asset-backed securities said to me,
+[15:39] quote,
+[15:39] When the government is giving you ridiculously cheap funding to buy ABS,
+[15:43] you take the money and say thank you.
+[15:45] And he did.
+[15:46] TALF was not that big.
+[15:48] It was $75 billion.
+[15:50] But it was hugely successful.
+[15:52] It really did jumpstart the fixed income markets.
+[15:55] And the Fed patted itself on the back.
+[15:57] But it had now developed a taste for direct intervention in markets.
+[16:01] As the GFC ended, the Fed was disappointed with the economy's growth rate.
+[16:06] Now normally, when the economy emerges from a recession,
+[16:10] especially a severe recession, and the GFC was a severe recession,
+[16:13] the initial growth rates are high.
+[16:16] Not post-GFC.
+[16:17] The growth rate was a lowly 2%.
+[16:19] And the Fed worried that because that growth rate was so low,
+[16:22] the economy could slip back into recession.
+[16:25] So it initiated a series of quantitative easings, QE.
+[16:30] QE means that the Fed goes out and buys varied kinds of securities.
+[16:34] For example, the Fed bought bonds from banks.
+[16:37] Now the banks have more cash.
+[16:40] And the hope was that the banks would use that excess liquidity to make loans
+[16:44] and that would jumpstart the real economy.
+[16:46] Or at least that was the hope anyway.
+[16:48] Now the first QE occurred from November 2008 through mid-2010.
+[16:53] And by the end, the Fed bought $1.75 trillion
+[16:56] across MBS, agency debt, and long-term treasuries.
+[17:01] Unfortunately, GDP growth did not improve that much.
+[17:04] So the Fed did it two more times.
+[17:06] QE 2 was from November 2010 till June 2011.
+[17:11] And the Fed bought $600 billion in long-term treasuries.
+[17:14] QE 3 occurred from September 2012 till October 2014.
+[17:20] And during that period, the Fed purchased $40 to $85 billion per month of varied securities.
+[17:25] From an economic perspective, in my view,
+[17:28] QE did not accomplish very much for the real economy.
+[17:31] As I said, one of the hopes was that the banks would take the excess cash
+[17:35] generated by QE and make more loans.
+[17:38] The banks did not.
+[17:39] Why?
+[17:40] Dodd-Frank was passed in late 2010.
+[17:43] Thereafter, the Fed became the chief bank regulator of the banks.
+[17:46] And in that role, the Fed forced the banks to delever and de-risk.
+[17:50] Banks are not going to increase loan volume when they are delevering.
+[17:54] It's quite ironic.
+[17:55] One part of the Fed created QE at least partially to get banks to lend more.
+[17:59] And the regulatory part of the Fed accomplished the opposite.
+[18:03] We'll talk in a bit about where all that money went.
+[18:05] But before we do, let's mention the last QE, the COVID QE.
+[18:10] When COVID struck in March 2020, the economy stopped and the stock market collapsed.
+[18:16] So the Fed took out its QE playbook and did it again.
+[18:20] COVID QE occurred from March 2020 until the spring of 2022.
+[18:24] And the program was launched with an initial $700 billion in purchase commitments and open-ended
+[18:31] monthly buying, which included $80 billion a month in treasuries and $40 billion a month
+[18:36] in MBS.
+[18:38] That's a lot of buying.
+[18:39] So there were four QEs plus TALF.
+[18:42] At the end, the Fed's balance sheet had exploded to $9 trillion by April 2022.
+[18:48] Now, we can have arguments about the efficacy of all the QEs on the economy.
+[18:52] My view is that QE had a less-than-hoped impact on the real economy, but I'll let the economists
+[18:57] debate the full impact or lack of impact.
+[19:00] But its impact on the investing world was enormous.
+[19:03] The QE cheap money found its way into the investing world, and it ushered in an entirely new investment
+[19:10] regime.
+[19:11] I'd call this investment regime, for lack of a better term, the speculative regime.
+[19:17] It is a regime that has succeeded on the backs of very cheap money and low interest rates,
+[19:24] the combination of which invites investors to speculate.
+[19:28] The regime has many tentacles, and I'll list many of them right now.
+[19:33] One, a bull market that started in late spring 2009 until the present day.
+[19:39] On April 1, 2009, the S&P stood at $793, and NASDAQ was at $1,500.
+[19:46] Today, the S&P and NASDAQ are higher by 800% plus and 1,500% for NASDAQ.
+[19:54] Both the S&P and NASDAQ, this is number two, both the S&P and NASDAQ did well.
+[19:58] An incredible bull market.
+[20:00] But NASDAQ, as I pointed out, outperformed the S&P.
+[20:03] And that gives a hint as to the speculative nature of this regime, and let's explore that
+[20:09] some more.
+[20:10] Number three, since the beginning of 2010, large cap growth stocks have outperformed value stocks
+[20:16] by over 300%.
+[20:19] Number four, the speculative regime has hurt shorting stocks.
+[20:23] When money is cheap, sins are forgiven, and often forgiven, quickly.
+[20:27] Shorting stocks has been a losing game to such a degree that some of the most famous short
+[20:31] sellers have retired.
+[20:32] Third, five, when money is cheap, that helps businesses do well that employ leverage as a
+[20:39] central part of their strategy.
+[20:41] Now, who is that?
+[20:42] Well, obviously, that's private equity.
+[20:44] And so in 2009, private equity's assets stood at $2.5 trillion, and today, private equity's
+[20:50] assets stand at $7 trillion.
+[20:52] Number six, it's one thing for there to be a bull market where growth consistently outperformed
+[20:57] value.
+[20:58] But for a regime to be truly speculative, you need speculative asset classes to soar.
+[21:04] And that brings us to venture capital and crypto.
+[21:07] By its very nature, venture capital is a speculative asset class.
+[21:11] And at the beginning of 2010, VC was only $240 billion in size.
+[21:16] But today, it's $1.4 trillion, or six times larger.
+[21:20] Crypto is the other important speculative asset class.
+[21:23] In 2012, crypto was solely Bitcoin, and it began 2012 at a price of around $5.
+[21:30] Bitcoin's peak was $126,000 on October 6, 2025.
+[21:35] That's quite a run.
+[21:37] The funny thing about crypto is that no one, and I mean no one, has ever articulated a good
+[21:42] reason as to why you should own it.
+[21:43] The so-called crypto experts all say the same thing, buy crypto as a hedge against fear currency.
+[21:51] In other words, crypto is like digital gold.
+[21:54] The problem is that crypto acts inversely to its own thesis.
+[21:57] If crypto was a hedge against fear currency, then on days where fears of inflation were rampant,
+[22:03] interest rates were rising, and NASDAQ was collapsing, crypto should go up, and vice versa.
+[22:09] Instead, crypto goes up with NASDAQ.
+[22:11] The correlation is exceptionally high.
+[22:14] This means, in my view, that crypto is just a form of speculating about speculating.
+[22:20] And that's what happens in a speculative regime.
+[22:23] Investors start speculating on asset classes for no good investment reasons.
+[22:27] They do so because they can.
+[22:29] The funny thing about investment regimes is that they can make you feel smarter than you
+[22:33] really are.
+[22:34] Take private equity.
+[22:35] It's an industry whose assets have exploded.
+[22:38] The executives who run private equity companies have made fortunes.
+[22:43] And I'm sure many of them think that they are geniuses.
+[22:45] How could they not?
+[22:47] And yet, the principal reason for private equity success is not their genius.
+[22:51] It's largely cheap money created by the Fed.
+[22:53] An entire generation of private equity executives have mistaken cheap money for genius.
+[22:59] Now let's discuss whether this speculative regime is ending and what this will mean.
+[23:03] There is a new sheriff in town.
+[23:06] The new head of the Fed, Kevin Warsh, has a different view of things.
+[23:10] He despises QE.
+[23:11] So I don't think we will have any QE on his watch.
+[23:14] He is also an inflation hawk and is in the process of raising rates.
+[23:18] Now I don't know how much more the Fed will raise rates, but I do believe that the cost of
+[23:22] capital will be permanently higher than it has been.
+[23:27] So what are the implications?
+[23:28] Before I discuss the implications, let me add that this is early in my thinking process.
+[23:32] Figuring out regime changes and what they mean takes time.
+[23:36] So I'm just going to take a stab at the issue.
+[23:39] Number one, shorting stocks will come back.
+[23:42] When the cost of capital is higher, all sins are not forgiven.
+[23:45] There should be many more shorting opportunities in the future.
+[23:48] Number two, stock picking will be back.
+[23:51] Again, when the cost of capital is higher, you can't just buy growth stocks and forget about it.
+[23:55] The balance sheet and cash flow of every company are now much more important.
+[24:00] And this is all good for stock picking.
+[24:02] Three, crypto is done.
+[24:04] Crypto has been in a bear market since the end of last year.
+[24:07] Looking back, we may say that that was the tip of the spear of this regime change.
+[24:13] In a world of higher costs of capital and less speculation, speculative asset classes perform
+[24:19] poorly.
+[24:20] Number four, private equity is in trouble.
+[24:22] The business model of private equity is to buy companies, load them up with debt, and
+[24:26] then eventually sell them.
+[24:27] In its most recent vintages, private equity loaded up on companies when the Fed cut rates
+[24:32] to zero during COVID.
+[24:34] Private equity is now stuck with these companies and can't sell them because rates are much
+[24:39] higher.
+[24:40] Private equity has 32,000 such stranded companies that are valued at $3.8 trillion.
+[24:47] I doubt most institutions will invest that much more in private equity when they can't get
+[24:53] their existing money out.
+[24:55] Five, it's going to be a lot harder to make money in VC.
+[24:58] If speculative stocks underperform, it's going to be hard for VCs to find exits for their
+[25:03] investments.
+[25:04] Six, one of the reasons why the bull market was so powerful was that there was enormous
+[25:09] multiple expansion.
+[25:10] When you own a stock whose earnings are going up and the multiple, let's say, triples, you make
+[25:15] a lot of money.
+[25:17] In a world of higher costs of capital, multiple expansion is harder to come by.
+[25:21] That's why stock picking again becomes ever more important.
+[25:25] Seven, as long as tech companies are raising debt to fund their AI CapEx plans, a world of
+[25:31] higher costs of capital will hurt the valuations of those tech companies.
+[25:35] Only when they return to positive cash flow can their multiples expand.
+[25:40] Let me add an important caveat to this thesis.
+[25:43] If the U.S. enters into a severe recession soon, the Fed could soon reverse course, cut
+[25:49] rates, and engage in more financial repression, meaning more QE.
+[25:53] I don't think that's likely under Warsh, but it is possible.
+[25:57] If that occurs, we will not enter a new investment regime, but we will go back to the old one.
+[26:02] Again, given the philosophy of Kevin Warsh, that would seem unlikely, but hey, you never
+[26:07] know.
+[26:13] We will release an interview with recurring guest Rob Oliver, who covers software for Baird.
+[26:29] The software sector is in turmoil, and we discuss why and where there are opportunities.
+[26:34] Finally, if you want to go deeper on any of this, like how I'm thinking about specific
+[26:39] AI stocks, the neoclouds, and what the Fed does next, that's what we do every day on Real
+[26:45] Eisemann Playbook Premium.
+[26:46] The link is in the description, and that's also the best way to support what we do here
+[26:52] on YouTube.
+[26:53] And please let me know the topics you'd like me to cover next, and put that down in the
+[26:57] comments below.
+[26:58] I do generally read them, and your suggestions from last year and now are part of why this
+[27:04] one exists.
+[27:05] With that said, thanks for watching, and I'll see you next time.
+[27:09] And that's the wrap.
+[27:12] This podcast is for informational purposes only and does not constitute investment advice.
+[27:18] The host and guests may hold positions in stocks discussed, opinions expressed on their
+[27:22] own and not recommendations.
+[27:23] Please do your own due diligence and consult a licensed financial advisor before making
+[27:27] any investment decisions.
