@@ -1,5 +1,9 @@
 # GMO: Jeremy Grantham & Ben Inker (Gate 2 dossier, group B; one source)
 
+> **Gap-fill pass 2026-12-14 (done directly, lean scope).** GMO's PDF archive before 2023 could not be reached systematically (URL patterns 404; third-party comparison pages blocked), so the systematic 7-year series could not be extended year by year. Added 5 dated rows instead: May-2004 7-year forecast (secondary), Jan-2018 "melt-up" (miss), Jan/Jul/Aug-2022 superbubble calls (partial, miss, miss). New tally: **hit 5 / partial 5 / miss 7 / unresolved 2 / too-vague 1** (20 rows) → strict 29%, with partial=½ 44% (17 resolved).
+>
+> **Domain split (H/P/M):** valuation extremes 2000 / 2007 / 2009 **3/0/0** — the real edge. Relative value (EM vs US, value vs growth, non-US 2025) **2/2/1**. Absolute US-equity levels and bubble-burst timing 2010–2024 **0/2/6** — consistently wrong. **Digest rule: use GMO for "what is cheap vs expensive" and long-horizon relative ranking; do not use their US-index levels or crash timing.** Sample (~20) is still below the ~35 target.
+
 ## Professional background & key roles
 - **Jeremy Grantham:** co-founded GMO in 1977 and is its long-term investment strategist (https://en.wikipedia.org/wiki/GMO_LLC). Age ~87. GMO says his interview views are personal.
 - **Ben Inker:** joined GMO in 1992. Co-head of Asset Allocation and PM across equity and multi-asset strategies (https://ritholtz.com/2021/02/mib-ben-inker-gmo/). Main author of the Quarterly Letter (e.g. https://www.gmo.com/globalassets/articles/quarterly-letter/2026/gmo-quarterly-letter_3q-2026.pdf).
@@ -45,7 +49,7 @@ The Dec-2022 and Dec-2024 forecasts were also read: US large -0.7% and -5.2% res
 - **One-big-call dependence:** high (2000, 2008). Relative-value calls (value, non-US) are their more useful edge.
 
 ## Evidence quality grade + score
-**Grade B** (top of range). 15 rows across 4+ regimes; 12 primary, 3 rest on secondary summaries.
+**Grade B** (after gap-fill: 20 rows; originally 15 rows across 4+ regimes; 12 primary, 3 rest on secondary summaries.
 Tally: **5 hits / 3 partial / 4 miss / 2 unresolved / 1 too-vague.**
 
 ## Biases & limitations
