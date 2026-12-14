@@ -1,0 +1,10 @@
+id,issue,source,layer,claim,variable,direction_level,check_date,baseline_at_issue,status
+1,2026-12-14,Michael Gapen (Morgan Stanley),institutional_consensus,25bp hike at Jan 2027 FOMC,fed funds,+25bp,2027-01-31,4.00-4.25%,open
+2,2026-12-14,Michael Gapen (Morgan Stanley),institutional_consensus,further 25bp hikes in March and April 2027,fed funds,+50bp,2027-04-30,4.00-4.25%,open
+3,2026-12-14,FOMC median (SEP Dec 2026),official,fed funds 4.6% at end-2027,fed funds,4.6%,2027-12-31,4.1% midpoint,open
+4,2026-12-14,Andrew Sheets (Morgan Stanley),institutional_consensus,US 10Y about 5% at end-2027,UST 10Y,~5%,2027-12-31,4.93% (2026-12-10),open
+5,2026-12-14,Andrew Sheets (Morgan Stanley),institutional_consensus,oil moving toward $75 in 2027,Brent,~$75,2027-12-31,$101 (2026-12-08),open
+6,2026-12-14,Mike Wilson (Morgan Stanley),institutional_consensus,correction over; buy dips [measurable reading: S&P 500 above 7066 in 3 months - assumption],S&P 500,>7066,2027-03-14,7066 (2026-12-11),open
+7,2026-12-14,PIMCO (Seidner/Dhawan),institutional_consensus,inflation has peaked; disinflation wave ahead [reading: core PCE 2027 below Fed 2.7%],core PCE,<2.7%,2027-12-31,Fed SEP 2027 core 2.7%,open
+8,2026-12-14,Uri Greenfeld,core,new round of US tariffs within weeks,tariffs,new round,2027-01-31,,open
+9,2026-12-14,GMO,core,US large cap lags Japan small value and EM value over 7 years,relative real return,US large -6.8%/yr real,2033-10-31,7-yr forecast as of 2026-10-31,open
