@@ -1,0 +1,1 @@
+{"name":"market-update-pdf","private":true,"version":"0.1.0","description":"Render Hebrew RTL HTML reports to PDF with Playwright","dependencies":{"@fontsource/heebo":"^5.3.1"}}
