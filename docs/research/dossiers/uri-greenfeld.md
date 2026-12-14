@@ -1,5 +1,9 @@
 # Uri (Ori) Greenfeld (אורי גרינפלד) - Gate 2 dossier (Group G, Israel)
 
+> **Gap-fill pass 2026-12-14 (done directly, lean scope).** Sampled his Globes tag page (articles 2018–2024) and added 3 dated rows: Oct-2018 deficit forecast (partial), Jun-2019 "end of cycle" (partial), Jan-2021 equity optimism (hit). Calcalist episode summaries could not be fetched (JS-rendered), so the 2024–2026 podcast period remains thinly sampled. Revised tally ≈ **5 hits / 9 partials / 2 misses** (16 rows, several bundled) → strict ~31%, with partial=½ ~59%. The high share of partials reflects hedged, directional calls rather than sharp misses. The Psagot investment-committee claim is **still single-source** (the Globes story of his May-2024 move is paywalled and its visible lede does not mention it).
+>
+> **Domain split (rough):** Israel monetary/fiscal reaction (BoI bond buying Mar-2020, deficits) — good; equities direction — good (Dec-2018, Jan-2021); inflation regime 2021–22 and Fed-easing timing — weak (early-easing bias). **Digest rule: trust on Israeli policy reaction and market direction; discount his rate-cut timing.** Sample (~16) remains below the ~35 target.
+
 ## Gate 1 background verification (done first)
 | Claim | Verified? | Source(s) |
 |---|---|---|
