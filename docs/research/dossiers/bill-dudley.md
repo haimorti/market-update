@@ -1,5 +1,9 @@
 # William (Bill) Dudley — Gate 2 dossier (group E)
 
+> **Gap-fill pass 2026-12-14 (done directly, lean scope).** Added 7 dated rows from a systematic look at his 2019–2025 column flow (2019 Fed path ×2, Dec-2020 inflation warning, Dec-2021 taper, Sep-2024 50bp call, Oct-2025 ×2). New tally: **hit 14 / partial 5 / miss 6 / unresolved 2** (+1 n/a GFC) → strict 56%, with partial=½ 66% (25 resolved). Caveat: ~4 hits are near-consensus/low-information (Oct-2019 cut, Dec-2021 taper, Jun-2023 hike, Jan-2022). Sample is ~26 rows vs ~35 for other core names; most sources remain syndicated excerpts/snippets (paywall).
+>
+> **Domain split (H/P/M):** Fed / rates path vs market pricing **12/2/1 (80% strict)** — his real edge, repeatedly non-consensus (May-2021, Jul-2022, Oct-2024 trough, Oct-2025, Feb-2026). Inflation **1/1/1**. Recession / growth **1/2/5** — systematically too bearish (Sahm-rule reasoning). **Digest rule: trust on the Fed path and on "market underprices the Fed"; discount recession calls.**
+
 ## Background & key roles
 - Goldman Sachs: US economist from 1986, later chief US economist (succeeded by Jan Hatzius c. 2005).
 - Federal Reserve Bank of New York: head of Markets Group 2007-09; President & CEO and FOMC Vice Chair, Jan 2009 - Jun 2018. https://www.newyorkfed.org/aboutthefed/orgchart/dudley.html
@@ -47,7 +51,7 @@ Fed reaction function, rates path, market pricing vs. Fed intent, labour-market 
 - One-big-call dependence: none; strength is a repeated pattern (market underprices the Fed).
 
 ## Evidence grade & score
-Grade **B** (19 scorable rows across 2015, 2019-20, 2021-23, 2024, 2025, 2026; but most Bloomberg columns read via headline/abstract or syndicated excerpts, so not A). Tally: hit 9 / partial 4 / miss 5 / unresolved 1 (+1 n/a GFC).
+Grade **B** after gap-fill (26 rows; was 19 scorable rows across 2015, 2019-20, 2021-23, 2024, 2025, 2026; but most Bloomberg columns read via headline/abstract or syndicated excerpts, so not A). Tally: hit 9 / partial 4 / miss 5 / unresolved 1 (+1 n/a GFC).
 
 ## Biases & limitations
 Former Fed insider: inside-baseball framing; defends Fed independence (2019 "Don't enable Trump" column drew controversy). No book to talk (no fund). Narrow scope: US rates/Fed only; little on equities, FX, Europe. Sahm-rule mechanical reasoning drove his recession misses.
