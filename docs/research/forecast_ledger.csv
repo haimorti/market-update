@@ -12,3 +12,8 @@ id,issue,source,layer,claim,variable,direction_level,check_date,baseline_at_issu
 11,2026-12-14,Gilon & Gordon (ep. 96),israel_channel,market overprices hikes: fewer than ~2.5 more hikes by end-2027; add US bonds,fed funds / UST,<2.5 hikes,2027-12-31,market ~2.5 hikes priced (2026-12-02),open
 12,2026-12-14,Gilon & Gordon (ep. 96),israel_channel,shekel weakness is liquidity not loss of confidence (Israel 5Y CDS stable),USD/ILS & CDS,CDS ~62bp stable,2027-03-31,USD/ILS 3.314,open
 13,2026-12-14,BlackRock (BII),institutional_consensus,US growth ~2% in 2027; 10Y stays above 5%,US GDP / UST 10Y,~2% / >5%,2027-12-31,Fed SEP 2.5%; 10Y 4.93%,open
+14,2026-12-14,Ed Yardeni,core,"one more Fed hike (Jan-2027, to 4.25-4.50%) then pause; neutral rate",fed funds,exactly one more hike then hold,2027-06-30,4.00-4.25%,open
+15,2026-12-14,Ed Yardeni,core,no US recession in 2027; Nov-20 S&P low (6910) holds,US recession / S&P 500,no recession; >6910,2027-12-31,S&P 7066,open
+16,2026-12-14,Ed Yardeni,core,"S&P 500 at 8500 end-2027 (2028 EPS $475 x 18) - low weight, index target",S&P 500,8500,2027-12-31,7066,open
+17,2026-12-14,Michael Howell,core,global liquidity trough between Mar-2027 (variable-cycle model) and H2-2027 (fixed 65-month model),CrossBorder GLI,trough in 2027,2027-12-31,GLI momentum weak,open
+18,2026-12-14,Michael Howell,core,difficult H1-2027 for markets; policymakers ease by Q2-2027,Fed policy / risk assets,easing by Q2,2027-06-30,Fed signalling hikes,open
