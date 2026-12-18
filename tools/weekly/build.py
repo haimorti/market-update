@@ -2,7 +2,7 @@
 Usage: python3 build.py docs/digests/YYYY-MM-DD
 Refuses to build if facts.csv in the issue folder is missing or has a row whose 'verified' is not 'yes'."""
 import csv, re, sys, os, subprocess
-d = sys.argv[1].rstrip('/'); name = os.path.basename(d)
+d = os.path.abspath(sys.argv[1]); name = os.path.basename(d)
 fc = os.path.join(d, 'facts.csv')
 if not os.path.exists(fc): sys.exit('STOP: facts.csv missing - fact-check gate not done')
 bad = [r for r in csv.DictReader(open(fc, encoding='utf-8')) if r['verified'].strip().lower() != 'yes']
