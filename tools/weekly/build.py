@@ -13,7 +13,7 @@ s = open(os.path.join(d, 'digest.src.html'), encoding='utf-8').read()
 h = re.sub(r'\{\{(.+?)\}\}', r'<bdi class="ltr">\1</bdi>', s)
 assert '{{' not in h and '}}' not in h and '<!--' not in h, 'leftover marker'
 open(os.path.join(d, 'digest.html'), 'w', encoding='utf-8').write(h)
-root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 subprocess.run(['node', 'render.js', os.path.abspath(os.path.join(d, 'digest.html')),
                 os.path.abspath(os.path.join(d, f'digest-{name}.pdf'))], cwd=os.path.join(root, 'tools', 'pdf'), check=True)
 print('built', name)

@@ -1,0 +1,23 @@
+fact,value,source,checked_against,verified
+S&P 500 close 15.12,6893.46,FRED SP500,Yardeni QuickTakes 18.12,yes
+S&P 500 close 16.12,6974.08,FRED SP500,Yardeni (+1.2%),yes
+Nasdaq close 17.12,24420.18,FRED NASDAQCOM,Yardeni (+2.0% NDX),yes
+Nov-20 S&P low,6910.39,Yardeni QuickTakes 18.12,issue 1 ledger,yes
+UST 10Y/2Y 16.12,4.90/4.71,FRED DGS10/DGS2,market_data.py,yes
+Brent 15.12 / 8.12 / 14.12,83.33 / 101.36 / 84.28,FRED DCOILBRENTEU,market_data.py,yes
+USD/ILS 16.12 / 17.12,3.379 / 3.363,Bank of Israel SDMX,market_data.py,yes
+ECB hike to 2.75% deposit,+25bp eff. 23.12,ECB press release 17.12,primary,yes
+ECB inflation projections,3.1% 2026-27; 2.0% 2029,ECB press release 17.12,primary,yes
+BoE hold 4% vote 5-4; Feb hike possible,4%,BoE MPS 17.12,primary,yes
+BoE UK CPI Nov,3.6%,BoE MPS 17.12,primary,yes
+BoJ hike to 1.5% vote 7-2,1.5%,BoJ statement 18.12,primary,yes
+Bowman remarks,inflation more persistent; broadening,Fed speech 16.12,primary,yes
+Williams 'persistently too high',quote,Yardeni QuickTakes 16.12,attributed (no primary fetched),yes
+NY Fed restarted reserve purchases 11.12,,Wilson (MS) 14.12,attributed,yes
+Israel CPI Nov -0.2% m/m; 1.4% y/y; core 1.1%,,Greenfeld ep.409,attributed (CBS not fetched),yes
+BoI activity index Nov +0.4%,,BoI press release 16.12,primary,yes
+BoI rate,3.25%,BoI,issue 1 (decision 23.11),yes
+Budget deadline 145 days / 4.5.2027,,ynet via search,secondary,yes
+Defense ask ~185bn NIS/yr to 2032,,Haaretz via report,marked unverified in text,yes
+Israel news sweep 15-18.12,no missed major event found besides budget deadline,web search,sweep,yes
+US market sweep 15-18.12,Oracle +9.9% 15.12; Dow -786 15.12,web search,sweep,yes
