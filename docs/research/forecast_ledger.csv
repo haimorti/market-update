@@ -3,7 +3,7 @@ id,issue,source,layer,claim,variable,direction_level,check_date,baseline_at_issu
 2,2026-12-14,Michael Gapen (Morgan Stanley),institutional_consensus,further 25bp hikes in March and April 2027,fed funds,+50bp,2027-04-30,4.00-4.25%,open
 3,2026-12-14,FOMC median (SEP Dec 2026),official,fed funds 4.6% at end-2027,fed funds,4.6%,2027-12-31,4.1% midpoint,open
 4,2026-12-14,Andrew Sheets (Morgan Stanley),institutional_consensus,US 10Y about 5% at end-2027,UST 10Y,~5%,2027-12-31,4.93% (2026-12-10),open
-5,2026-12-14,Andrew Sheets (Morgan Stanley),institutional_consensus,oil moving toward $75 in 2027,Brent,~$75,2027-12-31,$101 (2026-12-08),open
+5,2026-12-14,Andrew Sheets (Morgan Stanley),institutional_consensus,oil moving toward $75 in 2027,Brent,~$75,2027-12-31,$101 (2026-12-08) [corrected 2026-12-18: Brent was $84.28 on 2026-12-14; $101 was 2026-12-08],open
 6,2026-12-14,Mike Wilson (Morgan Stanley),institutional_consensus,correction over; buy dips [measurable reading: S&P 500 above 7066 in 3 months - assumption],S&P 500,>7066,2027-03-14,7066 (2026-12-11),open
 7,2026-12-14,PIMCO (Seidner/Dhawan),institutional_consensus,inflation has peaked; disinflation wave ahead [reading: core PCE 2027 below Fed 2.7%],core PCE,<2.7%,2027-12-31,Fed SEP 2027 core 2.7%,open
 8,2026-12-14,Uri Greenfeld,core,new round of US tariffs within weeks,tariffs,new round,2027-01-31,,open
@@ -13,7 +13,13 @@ id,issue,source,layer,claim,variable,direction_level,check_date,baseline_at_issu
 12,2026-12-14,Gilon & Gordon (ep. 96),israel_channel,shekel weakness is liquidity not loss of confidence (Israel 5Y CDS stable),USD/ILS & CDS,CDS ~62bp stable,2027-03-31,USD/ILS 3.314,open
 13,2026-12-14,BlackRock (BII),institutional_consensus,US growth ~2% in 2027; 10Y stays above 5%,US GDP / UST 10Y,~2% / >5%,2027-12-31,Fed SEP 2.5%; 10Y 4.93%,open
 14,2026-12-14,Ed Yardeni,core,"one more Fed hike (Jan-2027, to 4.25-4.50%) then pause; neutral rate",fed funds,exactly one more hike then hold,2027-06-30,4.00-4.25%,open
-15,2026-12-14,Ed Yardeni,core,no US recession in 2027; Nov-20 S&P low (6910) holds,US recession / S&P 500,no recession; >6910,2027-12-31,S&P 7066,open
+15,2026-12-14,Ed Yardeni,core,no US recession in 2027; Nov-20 S&P low (6910) holds,US recession / S&P 500,no recession; >6910,2027-12-31,S&P 7066,low-holds part: miss (2026-12-15 close 6893.46 < 6910.39); recession part: open
 16,2026-12-14,Ed Yardeni,core,"S&P 500 at 8500 end-2027 (2028 EPS $475 x 18) - low weight, index target",S&P 500,8500,2027-12-31,7066,open
 17,2026-12-14,Michael Howell,core,global liquidity trough between Mar-2027 (variable-cycle model) and H2-2027 (fixed 65-month model),CrossBorder GLI,trough in 2027,2027-12-31,GLI momentum weak,open
 18,2026-12-14,Michael Howell,core,difficult H1-2027 for markets; policymakers ease by Q2-2027,Fed policy / risk assets,easing by Q2,2027-06-30,Fed signalling hikes,open
+19,2026-12-18,Ed Yardeni,core,"S&P 500 at 7500 end-2026 - low weight, index target",S&P 500,7500,2026-12-31,6974 (12-16),open
+20,2026-12-18,Mike Wilson (Morgan Stanley),institutional_consensus,S&P 500 EPS growth +14% in 2027 (market prices -7%),S&P 500 EPS 2027,+14%,2028-03-31,,open
+21,2026-12-18,Mike Wilson (Morgan Stanley),institutional_consensus,bullish 3-6 months; buy the retest [operationalised: S&P 500 above 6985 on 2027-06-14],S&P 500,>6985,2027-06-14,6985 (12-14),open
+22,2026-12-18,GMO (Inker),core,mega-IPO supply: equity returns ~20% below average over next 12-18 months,US equity total return,~20% shortfall,2028-06-30,6974 (12-16),open
+23,2026-12-18,GMO,core,global deep value outperforms in 2027 [operationalised: MSCI ACWI Value vs MSCI ACWI],value vs market,outperform,2027-12-31,,open
+24,2026-12-18,Uri Greenfeld,core,"no Bank of Israel cut before budget approval, not before April 2027",BoI rate,no cut,2027-04-30,3.25%,open
