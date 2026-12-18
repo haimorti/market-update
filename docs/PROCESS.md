@@ -32,3 +32,7 @@ Before rendering, `facts.csv` in the issue folder lists every checkable fact in 
 
 ## 5. Deliver
 - Commit + push, send the PDF in the chat (pilot).
+
+## Running header and page numbers
+- Every issue has the name of the series, "המצפן הכלכלי", plus an issue line in its <head>: `<meta name="series" content="המצפן הכלכלי">` and `<meta name="issue" content="גיליון N · ...">`. Write plain text, without {{ }}; numbers are made LTR automatically.
+- tools/pdf/render.js puts the series and the issue line on the right of the header, and the current part (an h2 that starts with "חלק" or "פרק") on the left. The footer reads "עמוד X מתוך Y". This works for any booklet rendered with render.js.
