@@ -23,3 +23,8 @@ First issue under docs/PROCESS.md (fact-check gate, ledger loop, Dudley via Bloo
 ## Ledger items due (ledger_check.py 2026-12-25)
 - #19 Yardeni S&P 7500 end-2026 (check 12-31; first values in issue 3, resolution in issue 4)
 - #1 Gapen Jan hike, #8 Greenfeld tariffs (due 2027-01-31)
+
+## New Israeli voice (trial): Zabezhinsky / Meitav weekly
+- Read the review from 20.12 (and 27.12 if it is out) at meitav.co.il/economic_reviews/macro_analysis_2026/. Add his CPI Dec/Jan forecasts and his BoI 12-month forecast to the ledger.
+- Gate details: docs/research/gate_zabezhinsky.md
+- Dry run on 18.12: the gate refused an unverified row, refused leftover placeholders, then built cleanly. Page 3 had only 8 lines, so check for near-empty pages.
