@@ -1,3 +1,5 @@
+# Issue 4 (25.12). Issue 3 became the full monthly report in docs/digests/2026-12-monthly; Dudley and Zabezhinsky 13.12 are already there.
+
 # Issue 3 (2026-12-25) - working notes
 
 Covers 2026-12-19 .. 2026-12-25 (holiday week: US markets closed 12-25; expect thin publishing).
