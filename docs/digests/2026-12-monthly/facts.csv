@@ -35,3 +35,4 @@ Market table (S&P; Nasdaq; 10Y; 2Y; breakeven; HY; Brent; USD/ILS) last / 18.11 
 S&P monthly change 18.11->16.12,-4.8% (7323.63 -> 6974.08),FRED SP500,computed,yes
 Ledger count and statuses (32 rows; #25 hit; #15 partial miss),per forecast_ledger.csv,docs/research/forecast_ledger.csv,primary,yes
 Material dated 14.12 (issue 1 sections),as published 14.12,issue 1 sources,reviewed at issue-1 build (pre-gate process; noted in report header),yes
+Yardeni Bloomberg Talks 11.12 quotes (one-and-done; $500 EPS 2030 vs analysts 2028; semis P/E 30 -> <10 as stated),verbatim/attributed,Bloomberg Talks audio,own full transcript (faster-whisper); semis P/E not independently checked (flagged in text),yes

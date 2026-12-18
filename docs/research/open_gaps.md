@@ -5,7 +5,7 @@
 | 1 | Bridgewater: no free channel; the newsletter confirmation never arrived | Decide on a fallback (guest appearances) on 2027-01-15 |
 | 2 | Andy Constan: the First Principles episode of 20.11 is not transcribed | Transcribe, or wait for a new episode |
 | 3 | Louis-Vincent Gave: no new free report since August | Check monthly |
-| 4 | Yardeni on Bloomberg Talks, 11.12: not transcribed | Issue 4 |
+| 4 | Yardeni on Bloomberg Talks, 11.12 | DONE 2026-12-18 (added to issue 3) |
 | 5 | G&R quarterly commentary: arrives by email after sign-up | Read when it arrives |
 | 6 | Gmail filter for the label מודיעין-כלכלי: none exists, so mail lands in Updates | User creates it manually |
 | 7 | Gildin (Funder column): Funder blocks automated reading | Legitimate route only, e.g. a Funder email newsletter if one exists |
