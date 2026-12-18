@@ -23,3 +23,5 @@ id,issue,source,layer,claim,variable,direction_level,check_date,baseline_at_issu
 22,2026-12-18,GMO (Inker),core,mega-IPO supply: equity returns ~20% below average over next 12-18 months,US equity total return,~20% shortfall,2028-06-30,6974 (12-16),open
 23,2026-12-18,GMO,core,global deep value outperforms in 2027 [operationalised: MSCI ACWI Value vs MSCI ACWI],value vs market,outperform,2027-12-31,,open
 24,2026-12-18,Uri Greenfeld,core,"no Bank of Israel cut before budget approval, not before April 2027",BoI rate,no cut,2027-04-30,3.25%,open
+25,2026-12-25,Bill Dudley,core,Fed will hike at Dec-2026 FOMC despite negative payrolls (stated 2026-12-02/04),fed funds,+25bp,2026-12-09,3.75-4.00%,hit (consensus: fully priced; low information)
+26,2026-12-25,Bill Dudley,core,AI investment spending higher in 2027 than in 2026,US AI capex,up y/y,2028-03-31,,open

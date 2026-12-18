@@ -1,1 +1,6 @@
 fact,value,source,checked_against,verified
+Dudley quotes (2.12; 4.12),verbatim,Bloomberg Talks audio,own full transcript (faster-whisper),yes
+US unemployment Nov 2026,4.0%,FRED UNRATE,primary,yes
+S&P 500 YTD at 2.12,+7.3% (6896.24 -> 7401.26),FRED SP500,Dudley said 'up 7%',yes
+Fed hike 9.12 to 4.00-4.25%,+25bp,FOMC statement (issue 1),primary,yes
+Dudley column 1.12 'Get a grip',teaser quote,BGOV author page,primary (first paragraph),yes
