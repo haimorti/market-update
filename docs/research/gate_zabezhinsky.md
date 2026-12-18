@@ -1,6 +1,6 @@
 # Candidate: Alex Zabezhinsky (Meitav chief economist), weekly review. Checked 2026-12-18
 
-Gate 1 (tenure): Meitav (Dash) chief economist since 2010; Leumi analyst 2002-2009 (meitav.co.il/alex_zabezhinky). Pass.
+Gate 1: FAILED in the original screen (policy track: no public policy role). Admitted as an exception on 2026-12-18 at the user's decision, based on tenure (Meitav chief economist since 2010; Leumi analyst 2002-2009) and frequency.
 Gate 3 (frequency, free access): free weekly review at meitav.co.il/economic_reviews/macro_analysis_2026/ with a PDF. Pass.
 
 Gate 2 (light): latest monthly CPI forecast published before each release, vs CBS actual (api.cbs.gov.il, id 120010).

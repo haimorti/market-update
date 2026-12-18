@@ -25,3 +25,9 @@ id,issue,source,layer,claim,variable,direction_level,check_date,baseline_at_issu
 24,2026-12-18,Uri Greenfeld,core,"no Bank of Israel cut before budget approval, not before April 2027",BoI rate,no cut,2027-04-30,3.25%,open
 25,2026-12-25,Bill Dudley,core,Fed will hike at Dec-2026 FOMC despite negative payrolls (stated 2026-12-02/04),fed funds,+25bp,2026-12-09,3.75-4.00%,hit (consensus: fully priced; low information)
 26,2026-12-25,Bill Dudley,core,AI investment spending higher in 2027 than in 2026,US AI capex,up y/y,2028-03-31,,open
+27,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Israel CPI Dec-2026 +0.4% m/m,CPI m/m,+0.4%,2027-01-15,Nov -0.2%,open
+28,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Israel CPI Jan-2027 -0.1% m/m,CPI m/m,-0.1%,2027-02-15,,open
+29,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Israel 12m inflation 2.1% (Dec-2026 to Dec-2027),CPI y/y,2.1%,2028-01-15,1.4%,open
+30,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Bank of Israel rate 3.0% in 12 months,BoI rate,3.0%,2027-12-31,3.25%,open
+31,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,"Fed hikes at most once more, then likely cuts within a year",fed funds,max +25bp then cut,2027-12-31,4.00-4.25%,open
+32,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,MSCI World positive in 2027,MSCI World,up,2027-12-31,,open
