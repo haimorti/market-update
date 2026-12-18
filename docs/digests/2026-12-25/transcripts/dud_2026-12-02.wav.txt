@@ -1,0 +1,118 @@
+[0:00] With HSBC Corporate and Institutional Banking, finance stays simple as your global footprint grows.
+[0:07] Connect with an HSBC specialist today.
+[0:10] For big business, AI opened up a world of promise, but that world of promise turned into a world of pain.
+[0:17] Cost spiraling, data trapped, security and governance risks multiplying, and ROI out of reach.
+[0:24] That's why enterprises turn to Boomi to connect data, apps and AI, helping them operate securely, efficiently and at scale.
+[0:32] Boomi turns a world of AI pain into a world of AI gain.
+[0:36] As Boomi says, we got you.
+[0:38] Head to Boomi.com.
+[0:40] That's B-O-O-M-I dot com.
+[0:43] Small businesses are the pulse of every community.
+[0:46] They bring people together, create opportunities and drive growth.
+[0:49] Chase for Business helps business owners like you with personalized guidance and convenient digital tools all in one place.
+[0:56] With that guidance and your determination, you can take your business farther and help build a brighter future for your community.
+[1:03] Learn more at Chase.com slash business.
+[1:06] Chase for Business.
+[1:07] Make more of what's yours.
+[1:08] The Chase mobile app is available for select mobile devices.
+[1:11] Message and data rates may apply.
+[1:13] JPMorgan Chase Bank N.A.
+[1:15] Member FDIC.
+[1:16] Copyright 2026.
+[1:18] JPMorgan Chase and company.
+[1:23] Bloomberg Audio Studios.
+[1:26] Podcasts.
+[1:26] Radio.
+[1:27] News.
+[1:28] Looking ahead to the Fed's interest rate decision next week, it's pretty clear this Fed is set to hike interest rates.
+[1:33] Some people think maybe this Fed should sit it out.
+[1:36] The former New York Fed President Bill Dudley is writing,
+[1:38] letting the economy rip would just pressure inflation higher, destroy the Fed's credibility,
+[1:42] and unanchor inflation expectations that are already a bit adrift.
+[1:47] Bill joins us now for more.
+[1:48] Bill, welcome back.
+[1:49] Enjoy your columns as always, sir.
+[1:51] There are some arguments out there that this Fed is about to hike into a slowdown.
+[1:55] Why don't you buy them?
+[1:56] I just think, look at all the information you just cited.
+[1:58] Real GDP, final demand, retail sales, the employment trend.
+[2:04] Everything suggests, if anything, that the margin the economy is strengthening as opposed to weakening.
+[2:08] Second problem you have is that the Fed is just missing on one side of their mandate inflation and not the other side of the mandate in terms of the labor market.
+[2:16] And for all the people that have talked about the tightening of financial conditions that's occurred over the last couple of months,
+[2:20] it's pretty trivial in the grand scheme of things.
+[2:23] The stock market is still up 7% from the beginning of the year, up 0.2% over the last two years.
+[2:28] So people are overweighting the tightening of financial conditions as a reason to think that the economy is going to slow.
+[2:34] Bill, Fed chairs in years gone by would signal they'd go 25 and signal there's probably more to come.
+[2:39] This Fed chair is reluctant to do that, which is why there are some on the committee, including the Fed governor, Chris Waller,
+[2:45] who is pushing for a conversation about maybe doing more than 25 because there is a reluctance to signal they'll do another 25 in the coming months.
+[2:51] What do you expect communication to look like with that in mind next week?
+[2:55] Well, you're going to have some communication through the Summary of Economic Projections.
+[2:58] You will have the dot plot and that will give you a sense of what people think is going to happen in 2027.
+[3:03] So the question is how many rate hikes is going to be the median for 2027.
+[3:08] That will give you quite a bit of information about what the committee is thinking.
+[3:11] And the market is basically trying to fork out is it going to be one or two more cuts or is it going to be three or four?
+[3:16] And really that's going to depend on the trajectory of the economy and how the AI investment spending boom plays out.
+[3:21] I think people that are talking about the AI investment boom ending, I think it's going to end at some point, but I think that's very premature at this point.
+[3:30] We just had a startup company, Anthropic, that raised over $100 billion of equity.
+[3:34] That doesn't seem to me like a signal that the AI investment boom is over yet.
+[3:37] It might not be over, Bill, but certainly on the margins it's being slowed by an increasing amount of caution from credit investors, among others.
+[3:44] To what extent do you think that the Fed needs to take that into consideration, that that inflationary pressure will not reduce completely?
+[3:50] Could be sort of softening on the margins into 2027.
+[3:56] Well, I think it's good that things aren't quite as frothy in the AI sector.
+[4:00] So that's good news from the Fed's perspective.
+[4:02] It makes them probably a little bit less nervous that we're going to have another year of big increase in AI investment just like we had this year and next year.
+[4:10] But I think, you know, at the end of the day, the fact that things are priced probably a little bit more appropriately, you know, that's a good thing.
+[4:18] I think AI investment spending is going to be up next year compared to this year.
+[4:21] And that's the most important thing for the macroeconomy.
+[4:24] Do you think that the Fed should have press conferences or do you think that probably this will be the beginning of the end for both the press conference and the dot plot, at least for the foreseeable future?
+[4:33] Well, I think the important thing is to make sure that market participants understand the Fed's reaction function.
+[4:40] In other words, as the economic information comes in, how is that likely to weigh on monetary policy and the trajectory of interest rates?
+[4:47] If market participants understand what the Fed is likely, how the Fed is likely to respond, they can price it in immediately.
+[4:53] That makes monetary policy transmission work faster and more efficiently.
+[4:56] If you don't tell the markets anything about how you're thinking about the economy, then you're going to have a lot more volatility in the markets.
+[5:03] And we've seen some of that over the last couple of months.
+[5:05] But do you think we have seen the consequences of that then?
+[5:07] That's important. That's an important conclusion to take.
+[5:10] I think we've had more volatility in the markets because people are uncertain about what the Fed is going to do next.
+[5:15] And the very fact that people are debating is it could it be 50 basis points or just 25 suggests that the silence from the chairman is having an effect.
+[5:24] What's confusing for me, Bill, is that we have a chairman who wants to take a different approach, but he seems to be suffocated by the architecture of the communication of the last 15 years or so.
+[5:34] We've talked about it repeatedly on this program. He doesn't want to speak, but he still has a press conference.
+[5:38] He doesn't want to forecast, but there's still a dot plot.
+[5:40] And Lisa's getting at an important issue here.
+[5:43] You would like a Fed chair to articulate its reaction function.
+[5:47] We don't have one.
+[5:48] And if we don't have one, what's the purpose of a news conference?
+[5:51] And if we don't have a Fed chair that wants to forecast, why have a dot plot?
+[5:55] I made your point.
+[5:56] If the Fed chair doesn't want to communicate to the markets, then what's the point of the press conference?
+[6:00] I think that's a fair point.
+[6:02] I think the fundamental problem for Kevin Warsh, though, is that if he doesn't talk, then people are just going to get their signal from other Fed officials.
+[6:08] And that's what we've been seeing.
+[6:09] Other Fed officials are continuing to talk.
+[6:11] So in some ways, he's just reducing his own influence and power in terms of his role as chairman by being sound because people will just listen to other Fed speakers.
+[6:21] And that's certainly been the story of the last couple of months.
+[6:23] Bill, do you think he has the ability, the sway at the Federal Reserve to muzzle some of the Fed speakers, some of the officials in the coming year?
+[6:32] I think that'd be hard to do.
+[6:33] What's the tools for doing it?
+[6:34] You'd really have to be Druk-Countian in terms of basically saying, boy, if you keep speaking out, I'm going to cut your budget at your Federal Reserve Bank, something like that, to really have an effect.
+[6:44] The board of directors of the Federal Reserve Banks liked the fact that their presidents speak up.
+[6:49] That gets attention to their Reserve Banks.
+[6:51] I mean, Jim Buller basically set this whole thing in motion by talking frequently a number of years ago.
+[6:56] And other Reserve Banks looked around and said, why is my president not doing that?
+[6:59] And so we have a lot of Fed speakers today.
+[7:01] And the benefit of that is the fact that we now have higher qualified people who are vying for Federal Reserve Bank president positions.
+[7:09] There's a lot of people, friends of mine, who would love to be a Federal Reserve Bank president.
+[7:12] I don't think that was true 15, 20 years ago.
+[7:15] There's a job down in Atlanta still available, isn't there?
+[7:17] Ready to go?
+[7:18] I believe so.
+[7:19] Yeah, all right.
+[7:20] Talent bill, apply.
+[7:21] Bill Dudley, former New York Fed president.
+[7:24] Here at Bloomberg, we spend all week talking about markets and the economy.
+[7:28] And on Fridays, we help you make sense of what it all means for your money.
+[7:32] Bloomberg Money is our weekly look at the forces shaping your financial life.
+[7:37] We explore personal finance, investing and retirement with leading economists, strategists and wealth managers.
+[7:42] Join me, Scarlett Fu.
+[7:44] And me, Tom Keen, for smart conversations that help you make better financial decisions.
+[7:50] Subscribe to Bloomberg Money on Apple, Spotify or wherever you listen.

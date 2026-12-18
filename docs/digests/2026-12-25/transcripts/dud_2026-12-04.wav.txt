@@ -1,0 +1,121 @@
+[0:00] Growth requires more than capital. It requires the right connections.
+[0:05] HSBC Corporate and Institutional Banking combines global reach with local execution,
+[0:11] so banking stays simple as your footprint grows.
+[0:14] Connect with an HSBC specialist today.
+[0:18] For big business, AI opened up a world of promise, but that world of promise turned into a world of pain.
+[0:25] Cost spiraling, data trapped, security and governance risks multiplying, and ROI out of reach.
+[0:32] That's why enterprises turn to Boomi to connect data, apps and AI, helping them operate securely, efficiently and at scale.
+[0:40] Boomi turns a world of AI pain into a world of AI gain.
+[0:44] As Boomi says, we got you. Head to boomi.com. That's B-O-O-M-I dot com.
+[0:50] Small businesses are the pulse of every community. They bring people together, create opportunities and drive growth.
+[0:57] Chase for Business helps business owners like you with personalized guidance and convenient digital tools all in one place.
+[1:04] With that guidance and your determination, you can take your business farther and help build a brighter future for your community.
+[1:11] Learn more at chase.com slash business.
+[1:13] Chase for Business. Make more of what's yours.
+[1:16] The Chase Mobile App is available for select mobile devices.
+[1:19] Message and data rates may apply.
+[1:20] JPMorgan Chase Bank, N.A. Member FDIC. Copyright 2026. JPMorgan Chase and Company.
+[1:28] Bloomberg Audio Studios. Podcasts. Radio. News.
+[1:36] We welcome all of you across America.
+[1:38] I've been asking and asking and asking for this.
+[1:41] Speaking of the human condition, William Dudley at Goldman Sachs with Bill McKelvey years ago made market economics human.
+[1:49] He was honored to be New York Fed president for years.
+[1:53] He's been absolutely phenomenal about a higher interest rate regime.
+[1:58] Dr. Dudley joins us this morning.
+[2:01] Bill, to cut to the chase, are we getting used to a higher rate regime?
+[2:06] I think we are because you see the bond market has adjusted upward this year.
+[2:11] I think it's mostly because of the change in expectations about the Fed, not worries about the fiscal sustainability.
+[2:18] When I look at the 10-year Treasury note yield, I think it's pretty consistent with where we think the short-term rates are going to go over the next 6 to 12 months.
+[2:26] I look at where the rates go, and the belief here is an ex-post central bank has to wait for the data.
+[2:33] How ex-post are they right now?
+[2:36] How much do they have to wait to see the data?
+[2:39] I don't think they really need to wait.
+[2:41] I mean, if you think about monetary policy right now, there's very little indication that monetary policy is actually restrictive holding the economy back, number one.
+[2:50] Number two, the economy is at full employment, 4.0% unemployment rate today.
+[2:56] I think that was the most important statistic that we got from the payroll employment report.
+[3:00] And number three, the Fed's missing on the inflation side of the mandate, not the labor side of the mandate.
+[3:04] So all the conditions are in place for the Fed to tighten monetary policy.
+[3:08] And I don't think they're going to be deterred by the fact that we got a negative payroll today.
+[3:14] So, Bill, you know, with the unemployment rate of 4%, the labor market seems solid by just about every measure out there.
+[3:21] But again, as you mentioned just a moment ago, inflation continues to be a concern for consumers particularly and also for this Federal Reserve.
+[3:30] But in reality, what can the Fed do?
+[3:33] Well, I think the way to think about it is AI investment spending boom is increasing demand and putting upward pressure on rates.
+[3:41] And what the Fed basically has to do is tighten monetary policy sufficiently to free up capacity in the economy to accommodate that AI investment spending boom.
+[3:51] So essentially, rates have to go up to squeeze down housing, squeeze down consumer durable spending to accommodate the AI investment boom without having an inflationary consequence.
+[4:02] These are – McKelvey and Dudley didn't have this conversation with Goldman Sachs years ago.
+[4:08] How unusual, Bill, seriously, how unusual is this economy that we have right now where we've got this technological railroads across the nation, supply shock, investment shock?
+[4:23] How unusual is this across our Fed history?
+[4:26] I think it's pretty unusual.
+[4:28] I mean, you know, if you look at the academic writings on AI, people are saying that this could be the largest investment boom in U.S. economic history,
+[4:35] not just in nominal dollars, but as a share of GDP, bigger than the railroad build up, build out in the 19th century.
+[4:42] So the AI investment boom is without presence, number one.
+[4:46] Number two, we don't really know what the consequences of it are going to be in terms of is it going to be a stock market bubble that burst?
+[4:52] Is it going to be a huge gain in productivity?
+[4:54] So I would say that we're flying, you know, with less sight than we normally have about what the future is going to hold for us.
+[5:02] Let's parachute in Schumpeter and let's parachute in Hayek.
+[5:06] By definition, Bill Dudley, the process here, witness the open AI revenue mystery last night in the Wall Street Journal, is the market will clear.
+[5:16] How do you perceive we will clear this tech invention we're living?
+[5:21] Well, I think in the short run, the AI investment boom is still positive for growth, upward pressure on inflation, upward pressure on rates.
+[5:29] And then the question is going to be what was posed by OpenAI.
+[5:33] Are the AI providers actually going to receive the revenue commensurate with the investment that they've made?
+[5:39] And I think the interesting story in 2027, 2028 will be the price of compute and how much people are willing to pay for these AI models.
+[5:49] And if that turns out to be a positive story, then the investment spending boom will go on and the stock market will be well supported.
+[5:56] But if it turns out that people can't generate the $3 trillion of revenue that they need to justify this $10 trillion of investment,
+[6:03] then the AI stock market will turn over, the AI investment boom will end.
+[6:08] And then there'll be a very different situation for the Fed, adding positively to growth right now, adding, pushing upward pressure on inflation.
+[6:15] If it all starts to run in reverse, we'll be talking about Fed cutting rates, not raising rates.
+[6:21] Despite this rate environment higher for longer, Bill, the consumer seems to be hanging in there very well here.
+[6:28] We're hearing that from some of the retail sales coming through and hearing from some of the retailers going into this holiday.
+[6:33] Shopping season.
+[6:34] What's your call on this U.S. consumer today?
+[6:37] I think the consumer is the biggest surprise, frankly, of the outlook this year in the sense that people thought that the higher energy prices
+[6:44] and the residual effects of tariffs were going to crimp real income and therefore consumers were going to have to pull back.
+[6:51] And what's happened is consumer spending has been sustained.
+[6:53] And obviously a big part of that story is the stock market and the wealth gains generated by the stock market that have helped sustain consumer spending.
+[7:01] But I think it has been a surprise how strong consumer spending has been.
+[7:06] And I think if there's a vulnerability in the economy, it's the fact that consumer spending could start to turn over.
+[7:12] I mean, the wage trend has been very, very muted relative to the tightness of the labor market.
+[7:17] I think one of the most interesting questions over the next six months is do wage inflation stay quiescent, helping pull inflation down?
+[7:25] Or do wages accelerate in response to the fact that we now are at a 4.0 unemployment rate?
+[7:30] Just a vignette, folks, into what we live every day.
+[7:33] I was on the set with the microphones off Bill Dudley, the last Fed meeting.
+[7:39] And when I came back live on air, I said some things where I said to the producers, I said, I'm not really sure I should have said that, where I'm imparting my opinion into what Mr. Warsh is doing.
+[7:51] I wasn't putting in time out, Chair Paul.
+[7:53] But, you know, these are dicey times.
+[7:55] Bill Dudley, what does Chairman Warsh have to say December 9th to gain the confidence of the economic community?
+[8:05] Well, I think what he has to do is provide more information about how he thinks monetary policy should be adjusted as economic circumstances change.
+[8:13] I completely agree with Kevin Warsh that Ford guidance is in appropriation.
+[8:18] I do.
+[8:18] Make promises about what the Fed's going to do in the future.
+[8:21] But that doesn't rule out explaining how you're thinking about monetary policy.
+[8:25] What's your evaluation of the inflation outlook?
+[8:27] What's your evaluation of the labor market?
+[8:29] And the fact that he's so reluctant to talk about how he's thinking about the economic outlook makes it – people are very unclear about, you know, how he's likely to respond as the economic situation changes.
+[8:41] And the second thing it does is it basically outsources all the discussion to other Fed officials.
+[8:47] So he's sort of abdicated the field and let the other people talk about how they're thinking about the outlook.
+[8:53] So is this a little bit – I mean, help us here worldwide, Bill Dudley.
+[8:57] Was that some Berkeley shade on the gentleman from Stanford?
+[9:00] Were you going across the San Francisco back?
+[9:03] Was that some Berkeley shade right now on the gentleman from Stanford?
+[9:07] Well, I don't agree with this idea of his communication strategy.
+[9:11] Let's put it that way.
+[9:12] Oh, we're being delicate.
+[9:13] Bill, thank you, thank you, thank you for coming on this job today.
+[9:16] William Dudley, folks, I can't – he – you know, full disclosure, he honored me with a chapter in a book a million years ago, a lifetime ago.
+[9:23] Bill Dudley with the New York Fed forever and, of course, writing for Bloomberg Opinion as well.
+[9:30] Feet hurting by mile three?
+[9:32] Your shoes may be the problem.
+[9:34] Marathon Sports has been running New England since 1975, and their right fit process matches you to shoes and gear based on how you actually move.
+[9:42] From first 5Ks to marathons, every mile feels more comfortable.
+[9:47] Find your right fit today at MarathonSports.com.
+[9:51] That's MarathonSports, all one word, dot com.
+[9:54] Marathon Sports.
+[9:56] Buy runners.
+[9:57] For runners.
+[9:58] Here at Bloomberg, we spend all week talking about markets and the economy.
+[10:04] And on Fridays, we help you make sense of what it all means for your money.
+[10:07] Bloomberg Money is our weekly look at the forces shaping your financial life.
+[10:12] We explore personal finance, investing, and retirement with leading economists, strategists, and wealth managers.
+[10:18] Join me, Scarlett Fu.
+[10:19] And me, Tom Keen, for smart conversations that help you make better financial decisions.
+[10:25] Subscribe to Bloomberg Money on Apple, Spotify, or wherever you listen.
