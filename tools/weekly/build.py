@@ -10,7 +10,15 @@ if bad:
     for r in bad: print('UNVERIFIED:', r['fact'])
     sys.exit(f'STOP: {len(bad)} unverified facts')
 s = open(os.path.join(d, 'digest.src.html'), encoding='utf-8').read()
-h = re.sub(r'\{\{(.+?)\}\}', r'<bdi class="ltr">\1</bdi>', s)
+DATE = re.compile(r'^\d{1,2}\.\d{1,2}(\.\d{2,4})?$|^\d{4}$|^\d{1,2}/\d{4}$')
+def ltr(m):
+    t = m.group(1)
+    plain = re.sub(r'<[^>]+>|&amp;', '', t)
+    num = re.search(r'\d', plain) and not DATE.match(plain.strip()) and not re.search(r'[–-]', plain.strip()[:1])
+    num = num and (re.search(r'[%$₪]', plain) or re.fullmatch(r'[\d.,\s+−–-]+', plain.strip()))
+    num = num and not all(DATE.match(x.strip()) for x in re.split(r'[–-]', plain) if x.strip())
+    return f'<bdi class="ltr{" num" if num else ""}">{t}</bdi>'
+h = re.sub(r'\{\{(.+?)\}\}', ltr, s)
 assert '{{' not in h and '}}' not in h and '<!--' not in h, 'leftover marker'
 open(os.path.join(d, 'digest.html'), 'w', encoding='utf-8').write(h)
 root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))

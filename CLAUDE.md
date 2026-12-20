@@ -1,12 +1,12 @@
 # CLAUDE.md: the personal economic-intelligence system ("המצפן הכלכלי")
 
 Read this first. It holds everything a new session needs in order to continue from where the last one stopped.
-Status as of **18.12.2026**. Update the "Status" section at the end of every working session.
+Status as of **20.12.2026**. Update the "Status" section at the end of every working session.
 
 ## What this is
 - The owner is a private Israeli investor: long-term, passive.
 - The product is a **weekly Hebrew digest delivered as a PDF**, named **"המצפן הכלכלי"**. It collects analysis and forecasts from top professionals worldwide and in Israel. Its purpose is learning, not making decisions.
-- Full specification and decisions: `docs/PLAN.md`. Weekly procedure: `docs/PROCESS.md`. Both are mandatory reading before building an issue.
+- Full specification and decisions: `docs/PLAN.md`. Weekly procedure: `docs/PROCESS.md`. Writing and review method: `docs/REPORT_METHOD.md`. All three are mandatory reading before building an issue.
 
 ## How to work with the owner
 - **Reply in Hebrew, concisely. Depth is not length.** Be firm only about what is actually known, and mark interpretation with [הנחה].
@@ -14,7 +14,7 @@ Status as of **18.12.2026**. Update the "Status" section at the end of every wor
   - In the digest source, use `{{...}}`. build.py turns it into `<bdi class="ltr">`.
   - In chat replies, wrap the reply in `<div dir="rtl" align="right">` and put LTR bits in `<bdi>`.
 - Do not rewrite Hebrew copy unless asked.
-- **No subagents.** The owner said they burn through the quota. Do the work yourself.
+- **Agents:** do the main work yourself. The owner allowed (20.12) one or two review agents per issue when they improve the result: `critic` and `reader` (`.claude/agents/`). No other agent fan-out.
 - **Free sources only.** Deliver the PDF in the chat with SendUserFile.
 - **Digest depth:** at least about one page of explanatory prose per source that has new material. Cover:
   - the forecast and the reasoning, with its mechanism;
@@ -82,6 +82,7 @@ Status as of **18.12.2026**. Update the "Status" section at the end of every wor
 | 4 | `docs/digests/2026-12-25` | next weekly issue. `notes.md` holds the carry-over items. `digest.src.html` there is an old draft: replace it. Do not repeat Dudley 2.12/4.12 or Zabezhinsky 13.12. |
 
 ## Status (update at the end of each session)
+- **20.12.2026:** the report method was adopted from מצפן הדיור (docs/REPORT_METHOD.md): critic and reader passes, question headings, an implication at the end of every section, figures colored automatically by build.py. Keep the glossary and the per-source structure. Apply it from issue 4.
 - **18.12.2026:** issue 3 was delivered.
   - The owner has not yet given feedback. Ask about length (48 pages), order and what to cut.
   - Then build issue 4 for 25.12, following PROCESS.md.

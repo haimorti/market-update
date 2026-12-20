@@ -22,3 +22,4 @@ th { background: #e9eef6; }
 .tag { display: inline-block; font-size: 8.5pt; padding: 1px 6px; border-radius: 3px; background: #e9eef6; margin-left: 4px; }
 .pagebreak { page-break-before: always; }
 a { color: #12305a; text-decoration: none; }
+.num { color: #1a4f9c; font-weight: 700; }

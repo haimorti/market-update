@@ -36,3 +36,11 @@ Before rendering, `facts.csv` in the issue folder lists every checkable fact in 
 ## Running header and page numbers
 - Every issue has the name of the series, "המצפן הכלכלי", plus an issue line in its <head>: `<meta name="series" content="המצפן הכלכלי">` and `<meta name="issue" content="גיליון N · ...">`. Write plain text, without {{ }}; numbers are made LTR automatically.
 - tools/pdf/render.js puts the series and the issue line on the right of the header, and the current part (an h2 that starts with "חלק" or "פרק") on the left. The footer reads "עמוד X מתוך Y". This works for any booklet rendered with render.js.
+
+## Review (from issue 4)
+After the first build, follow docs/REPORT_METHOD.md:
+1. Run the critic and the reader agents in parallel.
+2. Fix what they found.
+3. The critic re-checks the fixes.
+4. Do the final build and look at the page images.
+5. In the delivery message, summarize what the critic and the reader found.
