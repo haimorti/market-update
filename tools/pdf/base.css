@@ -23,3 +23,4 @@ th { background: #e9eef6; }
 .pagebreak { page-break-before: always; }
 a { color: #12305a; text-decoration: none; }
 .num { color: #1a4f9c; font-weight: 700; }
+h2, h3, h4 { break-after: avoid; page-break-after: avoid; }

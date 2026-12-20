@@ -28,6 +28,12 @@ In the delivery message, say briefly what the critic and the reader found and wh
 - **A limitation that changes the meaning goes in the body text, explained.** A footnote is not enough.
 - **The conclusion sentence of a section may be bold.** At most one per section; no colored highlighting.
 
+## Structure additions (from the portable guide, 20.12)
+- **Top of the issue:** a strip of 3–4 key-figure cards: a large number and a short label.
+- **End of the issue:** a "בשורה התחתונה" box (two or three sentences: the picture of the week) and a "מה כדאי לבדוק בשבועות הקרובים" box, tied to the ledger's upcoming checks.
+- **Issue 4 is a trial:** it is judged as a finished product (analysis, writing, sources, layout). Apply the method to the full monthly only after the owner approves it.
+- **Writing rules are principles, not quotas.** Counted rules make the text robotic. If a section has no real implication, do not invent one.
+
 ## Numbers
 - Numbers in the market table and the ledger come from data (`market_data.py`, FRED, BoI, CBS), never typed from memory.
 - Numbers quoted from a source are attributed to that source ("לדבריו") and listed in facts.csv as attributed.
