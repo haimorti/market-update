@@ -1,7 +1,7 @@
 # CLAUDE.md: the personal economic-intelligence system ("המצפן הכלכלי")
 
 Read this first. It holds everything a new session needs in order to continue from where the last one stopped.
-Status as of **20.12.2026**. Update the "Status" section at the end of every working session.
+Status as of **25.12.2026**. Update the "Status" section at the end of every working session.
 
 ## What this is
 - The owner is a private Israeli investor: long-term, passive.
@@ -34,7 +34,7 @@ Status as of **20.12.2026**. Update the "Status" section at the end of every wor
 - Market data: run `python3 tools/weekly/market_data.py` in a scratch dir. It writes `market.json` from FRED and the BoI SDMX.
   - Use curl for FRED. Python urllib gets disconnected.
 - Ledger: `python3 tools/weekly/ledger_check.py YYYY-MM-DD`. It lists forecasts that are due and auto-scores S&P rows.
-  - Ledger file: `docs/research/forecast_ledger.csv` (32 rows).
+  - Ledger file: `docs/research/forecast_ledger.csv` (40 rows).
 - Build: `python3 tools/weekly/build.py docs/digests/<folder>`.
   - Fact gate: `facts.csv` must exist and every row must say `verified=yes`, or the build stops.
   - No `<!--` placeholders may remain.
@@ -79,19 +79,25 @@ Status as of **20.12.2026**. Update the "Status" section at the end of every wor
 | 1 | `docs/digests/2026-12-14` | pilot, 31 pages (before the fact gate existed) |
 | 2 | `docs/digests/2026-12-18` | pilot, 14 pages |
 | **3** | `docs/digests/2026-12-monthly` | **first full report**, a monthly consolidating 20.11–18.12; 48 pages. This is the first issue the owner reads. |
-| 4 | `docs/digests/2026-12-25` | next weekly issue. `notes.md` holds the carry-over items. `digest.src.html` there is an old draft: replace it. Do not repeat Dudley 2.12/4.12 or Zabezhinsky 13.12. |
+| 4 | `docs/digests/2026-12-25` | delivered 25.12, 19 pages. First issue built with the report method (critic + reader). Transcripts in `transcripts/`. |
+| 5 | `docs/digests/2027-01-01` (to create) | next weekly issue, about 1.1.2027. |
 
 ## Status (update at the end of each session)
-- **20.12.2026:** the report method was adopted from מצפן הדיור (docs/REPORT_METHOD.md): critic and reader passes, question headings, an implication at the end of every section, figures colored automatically by build.py. Keep the glossary and the per-source structure. Apply it from issue 4.
-- **18.12.2026:** issue 3 was delivered.
-  - The owner has not yet given feedback. Ask about length (48 pages), order and what to cut.
-  - Then build issue 4 for 25.12, following PROCESS.md.
-- **Scheduled run:** a one-shot task on 25.12.2026 at 07:07 Israel time (trigger `trig_01HoJ9zZ1D5ynFUi75UnWbqD`). It fires into the **original** session, not a new one.
-  - If you work in a new session, check `list_triggers` so that issue 4 is not built twice.
-- **Open gaps** to complete over time: `docs/research/open_gaps.md`. Check it in every weekly run.
+- **25.12.2026:** issue 4 was delivered from the scheduled run.
+  - Critic and reader both ran. Main fixes:
+    - 4.1 framing: only an actual cut decides; no cut does not refute Zabezhinsky.
+    - Greenfeld row 8 is back to open: it concerns global tariffs, not China.
+    - PCE headline y/y was unchanged at 3.8%.
+    - One market-table window, from 15.12.
+  - Ledger rows 33–40 are new.
+  - The owner still has not given feedback on issue 3 or 4. Ask about length, order and the glossary: the reader suggested cutting glossary terms unused in the issue, but the owner asked to keep the full glossary, so it was kept.
+  - G&R full Q3 PDF is behind a personal-details form. Ask the owner (open_gaps #5).
 - **Next ledger checks:**
-  - #19: Yardeni 7,500 by end-2026, due 31.12.
-  - #27: Zabezhinsky CPI Dec +0.4%, due 15.1.
-  - #1: Gapen, January hike.
-  - #8: Greenfeld, tariffs by 31.1.
+  - 31.12: #19 Yardeni 7,500.
+  - 4.1: BoI decision, #33 Zabezhinsky vs #37 G&G and #24 Greenfeld.
+  - 15.1: #27 CPI Dec (+0.4% / revised +0.2%).
+  - Jan FOMC: #1, #14.
+  - 31.1: #8 global tariffs.
 - **Bridgewater:** decide on a fallback channel on 15.1.2027.
+- **Open gaps:** `docs/research/open_gaps.md`. Check it in every weekly run.
+- **20.12.2026:** the report method was adopted (docs/REPORT_METHOD.md). Keep the glossary and the per-source structure.

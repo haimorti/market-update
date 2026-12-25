@@ -6,18 +6,18 @@ id,issue,source,layer,claim,variable,direction_level,check_date,baseline_at_issu
 5,2026-12-14,Andrew Sheets (Morgan Stanley),institutional_consensus,oil moving toward $75 in 2027,Brent,~$75,2027-12-31,$101 (2026-12-08) [corrected 2026-12-18: Brent was $84.28 on 2026-12-14; $101 was 2026-12-08],open
 6,2026-12-14,Mike Wilson (Morgan Stanley),institutional_consensus,correction over; buy dips [measurable reading: S&P 500 above 7066 in 3 months - assumption],S&P 500,>7066,2027-03-14,7066 (2026-12-11),open
 7,2026-12-14,PIMCO (Seidner/Dhawan),institutional_consensus,inflation has peaked; disinflation wave ahead [reading: core PCE 2027 below Fed 2.7%],core PCE,<2.7%,2027-12-31,Fed SEP 2027 core 2.7%,open
-8,2026-12-14,Uri Greenfeld,core,new round of US tariffs within weeks,tariffs,new round,2027-01-31,,open
+8,2026-12-14,Uri Greenfeld,core,new round of US tariffs on all countries (national-security probes) within weeks,tariffs,new round,2027-01-31,,open (2026-12-23: US-China truce extended to 2027-07-10; does not decide a forecast about global tariffs)
 9,2026-12-14,GMO,core,US large cap lags Japan small value and EM value over 7 years,relative real return,US large -6.8%/yr real,2033-10-31,7-yr forecast as of 2026-10-31,open
 10,2026-12-14,Uri Greenfeld,core,Fed will not stop hiking without a significant negative demand event,fed path,no pause absent demand shock,2027-06-30,4.00-4.25%,open
 11,2026-12-14,Gilon & Gordon (ep. 96),israel_channel,market overprices hikes: fewer than ~2.5 more hikes by end-2027; add US bonds,fed funds / UST,<2.5 hikes,2027-12-31,market ~2.5 hikes priced (2026-12-02),open
-12,2026-12-14,Gilon & Gordon (ep. 96),israel_channel,shekel weakness is liquidity not loss of confidence (Israel 5Y CDS stable),USD/ILS & CDS,CDS ~62bp stable,2027-03-31,USD/ILS 3.314,open
+12,2026-12-14,Gilon & Gordon (ep. 96),israel_channel,shekel weakness is liquidity not loss of confidence (Israel 5Y CDS stable),USD/ILS & CDS,CDS ~62bp stable,2027-03-31,USD/ILS 3.314,"open (2026-12-24: USD/ILS 3.309, back at base; CDS not checked)"
 13,2026-12-14,BlackRock (BII),institutional_consensus,US growth ~2% in 2027; 10Y stays above 5%,US GDP / UST 10Y,~2% / >5%,2027-12-31,Fed SEP 2.5%; 10Y 4.93%,open
 14,2026-12-14,Ed Yardeni,core,"one more Fed hike (Jan-2027, to 4.25-4.50%) then pause; neutral rate",fed funds,exactly one more hike then hold,2027-06-30,4.00-4.25%,open
 15,2026-12-14,Ed Yardeni,core,no US recession in 2027; Nov-20 S&P low (6910) holds,US recession / S&P 500,no recession; >6910,2027-12-31,S&P 7066,low-holds part: miss (2026-12-15 close 6893.46 < 6910.39); recession part: open
 16,2026-12-14,Ed Yardeni,core,"S&P 500 at 8500 end-2027 (2028 EPS $475 x 18) - low weight, index target",S&P 500,8500,2027-12-31,7066,open
 17,2026-12-14,Michael Howell,core,global liquidity trough between Mar-2027 (variable-cycle model) and H2-2027 (fixed 65-month model),CrossBorder GLI,trough in 2027,2027-12-31,GLI momentum weak,open
 18,2026-12-14,Michael Howell,core,difficult H1-2027 for markets; policymakers ease by Q2-2027,Fed policy / risk assets,easing by Q2,2027-06-30,Fed signalling hikes,open
-19,2026-12-18,Ed Yardeni,core,"S&P 500 at 7500 end-2026 - low weight, index target",S&P 500,7500,2026-12-31,6974 (12-16),open
+19,2026-12-18,Ed Yardeni,core,"S&P 500 at 7500 end-2026 - low weight, index target",S&P 500,7500,2026-12-31,6974 (12-16),open (7378.44 on 2026-12-23; needs +1.6%)
 20,2026-12-18,Mike Wilson (Morgan Stanley),institutional_consensus,S&P 500 EPS growth +14% in 2027 (market prices -7%),S&P 500 EPS 2027,+14%,2028-03-31,,open
 21,2026-12-18,Mike Wilson (Morgan Stanley),institutional_consensus,bullish 3-6 months; buy the retest [operationalised: S&P 500 above 6985 on 2027-06-14],S&P 500,>6985,2027-06-14,6985 (12-14),open
 22,2026-12-18,GMO (Inker),core,mega-IPO supply: equity returns ~20% below average over next 12-18 months,US equity total return,~20% shortfall,2028-06-30,6974 (12-16),open
@@ -25,9 +25,17 @@ id,issue,source,layer,claim,variable,direction_level,check_date,baseline_at_issu
 24,2026-12-18,Uri Greenfeld,core,"no Bank of Israel cut before budget approval, not before April 2027",BoI rate,no cut,2027-04-30,3.25%,open
 25,2026-12-25,Bill Dudley,core,Fed will hike at Dec-2026 FOMC despite negative payrolls (stated 2026-12-02/04),fed funds,+25bp,2026-12-09,3.75-4.00%,hit (consensus: fully priced; low information)
 26,2026-12-25,Bill Dudley,core,AI investment spending higher in 2027 than in 2026,US AI capex,up y/y,2028-03-31,,open
-27,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Israel CPI Dec-2026 +0.4% m/m,CPI m/m,+0.4%,2027-01-15,Nov -0.2%,open
+27,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Israel CPI Dec-2026 +0.4% m/m,CPI m/m,+0.4%,2027-01-15,Nov -0.2%,"open (revised by source on 2026-12-20 to +0.2%; score both, primary = latest pre-release forecast)"
 28,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Israel CPI Jan-2027 -0.1% m/m,CPI m/m,-0.1%,2027-02-15,,open
-29,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Israel 12m inflation 2.1% (Dec-2026 to Dec-2027),CPI y/y,2.1%,2028-01-15,1.4%,open
+29,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Israel 12m inflation 2.1% (Dec-2026 to Dec-2027),CPI y/y,2.1%,2028-01-15,1.4%,open (revised 2026-12-20 from 2.1% to 2.2%; score both)
 30,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Bank of Israel rate 3.0% in 12 months,BoI rate,3.0%,2027-12-31,3.25%,open
 31,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,"Fed hikes at most once more, then likely cuts within a year",fed funds,max +25bp then cut,2027-12-31,4.00-4.25%,open
 32,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,MSCI World positive in 2027,MSCI World,up,2027-12-31,,open
+33,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,BoI cut at 2027-01-04 decision more likely than the 10-15% priced [weak reading: only an actual cut scores; no cut does not refute],BoI rate,cut,2027-01-04,3.25%,open
+34,2026-12-25,Alex Zabezhinsky (Meitav),israel_trial,Israel CPI Feb-2027 +0.3% m/m,CPI m/m,+0.3%,2027-03-15,,open
+35,2026-12-25,Vishy Tirupattur (Morgan Stanley),institutional_consensus,AI-related debt issuance ~$940bn in 2027 (+25% implies ~$750bn 2026 base); 2027 is the peak supply year,AI credit issuance,~$940bn; peak,2028-03-31,>$660bn in 2026,open
+36,2026-12-25,Uri Greenfeld,core,no total US ban on chip sales to China; a middle path with clear regulation within months,US chip export policy,regulated sales continue; miss = H200 also banned or total freeze,2027-06-30,Congress bill pending Trump decision,open
+37,2026-12-25,Gilon & Gordon (ep. 97),israel_channel,"no BoI cut at 2027-01-04 (""with the market"", i.e. 10-15% chance)",BoI rate,no cut,2027-01-04,3.25%,open
+38,2026-12-25,Andy Constan,core,"markets churn, S&P 500 does not regain record (7688) in the next 1-2 months; real economic slowdown starts toward end-January",S&P 500 / US activity,<7688 through Feb; slowdown (my metric: Q1 GDPNow <1%),2027-02-28,7378.44 (2026-12-23),open
+39,2026-12-25,Jay Bacow & Jim Egan (Morgan Stanley),institutional_consensus,US mortgage rates stay above 7% in 2027; home prices +1-2.5% over 12-24 months,30Y mortgage rate / home prices,>7%; +1-2.5%,2027-12-31,>7%; home prices: Case-Shiller national Dec-2026,open
+40,2026-12-25,Andy Constan,core,"US debt-ceiling fight starts late Q1 2027, likely from February",debt ceiling / extraordinary measures,starts Feb-Apr,2027-04-30,,open

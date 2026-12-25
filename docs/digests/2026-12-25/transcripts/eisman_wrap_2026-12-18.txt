@@ -1,0 +1,365 @@
+[0:00] Oracle reported Tuesday night. Oracle stock is down over 40% this year. And this is the key part. It is overly reliant on open AI, which represents about half of its backlog. The market has gone through an intense correction, wiping out most of the gains for the year. So we need to understand which sectors and stocks causes the correction.
+[0:20] Google was the worst performing stock in the entire sector. Down 22%. Investors sold their tech stocks for fundamental reasons and played hide and seek by looking for places to hide. They found great hiding places in safety sectors and safety stocks. Let's try to figure out what has happened and why. That will give us some insight into next year. It's not inconceivable that a credit crunch due to slower AI leads us into a recession and a consumer crisis drives us deeper. What's it going to take to avoid all of this?
+[0:49] Let me explain. Hi, this is Steve Eisman, and this is the weekly wrap. This is for the week ending Friday, December 18, but recorded Thursday night, December 17. This is the last wrap for the year as I'm taking some vacation time. I'm going to spend most of this wrap wrapping up the year and the fourth quarter. All data that I discuss will be as of Friday, December 11.
+[1:23] But first, this week on Wednesday, December 16, on our premium subscription service, we posted an interview titled, It's Very Expensive to Be Poor with Meredith Whitney.
+[1:36] I would say there's 50% of households that are really struggling. So technically, 75% of households are living paycheck to paycheck.
+[1:44] So affordability is really hurting.
+[1:46] Is really hurting.
+[1:47] The bottom, call it 60%.
+[1:49] Let's figure out why.
+[1:50] Why?
+[1:51] Meredith was the bank analyst who predicted that Citigroup would cut its dividend in 2007, a very controversial call on its day.
+[2:00] Next Wednesday, December 23, also on our premium subscription service, we will post an interview with Dr. Arkel Giorgio.
+[2:08] Now, Dr. Giorgio has vast experience with healthcare insurers and providers, and she provides unique insights into our healthcare system and what's wrong with it.
+[2:19] Hope you tune in.
+[2:21] And on December 30th, we will post an interview that I did where I was interviewed at a college.
+[2:27] The interviewer was a business school professor, and I also took questions from the students.
+[2:31] Our last episode for Monday free release is December 21st with Peter Vanderslice, and we do a deep dive into AI adoption by industries.
+[2:42] We will be off Monday the 28th and return in 2027 on January 4th when we welcome back Gary Marcus.
+[2:52] I want to thank everyone for the incredibly moving response to the segment we aired last week about my daughter and the Gamut School, a nonprofit school she founded for children struggling with their mental health.
+[3:06] In the spirit of the holiday season, my wife and I, we've decided to match every dollar donated to Gamut through December 31st with $3 of my own, of our own, up to $100,000.
+[3:21] So if you donate $25, that becomes $100.
+[3:24] If you donate $100, that becomes $400.
+[3:27] The donation link is in the description below.
+[3:30] For those of you who missed last week's segment about the Gamut School, I want to learn more about the school and why this cause is so important to my family.
+[3:38] We'll be airing it again at the end of today's episode.
+[3:42] And now for the wrap.
+[3:44] On this week's wrap, we will discuss Oracle's earnings results, an analysis of the fourth quarter in 2026, what did well and what did not and why, and some thoughts for 2026, and also one mailbag.
+[3:57] So Oracle reported Tuesday night.
+[3:59] Now, Oracle's stock is down over 40% this year.
+[4:02] At around $100, it is down even more from its peak of $330 in the fall of last year.
+[4:09] It's down because it is smaller than the other hyperscalers, and the debt on its balance sheet has ballooned.
+[4:17] Its cash flow is now negative, and this is the key part, it is overly reliant on open AI, which represents about half of its backlog.
+[4:26] For the quarter, Oracle beat on the top and bottom lines, but its backlog, otherwise called RPO, fell by $26 billion to $638 billion when the consensus expected it to grow.
+[4:39] More importantly, free cash flow was negative $24.4 billion, but the company promised that it does not need to raise any more capital through fiscal 2030.
+[4:52] As a result, the stock was up 10% on Tuesday, but as far as I'm concerned, this earnings report does not alleviate concerns about Oracle's over-reliance on open AI.
+[5:03] As we all know, the market has gone through an intense correction, wiping out most of the gains for the year.
+[5:11] Of course, on Thursday of this week, the market had a big rally, but the correction impact, I think, still stands.
+[5:18] Fourth quarter to date, as of Friday, December 11, the S&P was down 8%, and NASDAQ was down 12%.
+[5:26] That's for the quarter.
+[5:28] As a result, as of last Friday, the S&P and NASDAQ were up only 3% and 1.5% for the year.
+[5:35] By the way, on October 6, both the S&P and NASDAQ were at 52-week highs and were up 14% and 19% for the year.
+[5:44] So the come down has been fast and furious, and there has been a lot of volatility.
+[5:50] Most of it bad, although this Thursday, the volatility was good.
+[5:54] Let's try to figure out what has happened and why.
+[5:58] Hopefully, that will give us some insight into next year.
+[6:02] Now, before we dig into the numbers, I want to make an important point.
+[6:05] Often, most of the time, the market rewards stock picking.
+[6:10] But when a massive reallocation occurs, stock picking is just not that important.
+[6:15] So when the market is seized by fear, investors will reallocate out of growth and out of cyclicals and into safety.
+[6:23] And that is what we have just experienced.
+[6:26] If you were a growth investor, it did not matter what growth stocks you picked.
+[6:31] You got obliterated.
+[6:32] One further point.
+[6:33] All 11 sectors of the S&P can be classified as growth or cyclical or safety.
+[6:39] However, this is a very important point.
+[6:42] Within every sector, there are growth cyclical or safety stocks.
+[6:47] That's why it gets a little bit more complicated.
+[6:49] So, for example, financials as a group are thought of as cyclical.
+[6:53] But within financials, the banks are cyclical.
+[6:56] Property and casualty is safety.
+[6:58] And Visa and MasterCard are growth.
+[7:01] This will become clearer as we examine this quarter's performance for each sector
+[7:05] and which stocks in each sector did well and did poorly.
+[7:09] An additional point.
+[7:10] The story of the quarter was, of course, the unwind of the AI trade.
+[7:14] After the peak of October 6, the AI trade succumbed to, one, increasing debt costs for all AI players,
+[7:22] but especially the neoclouds like CoreWeave.
+[7:26] Two, the midterm election results.
+[7:29] And three, the resignation and then rehiring of Jensen Wang.
+[7:33] The rehiring caused a very, very brief rally,
+[7:36] which then succumbed to bearish sentiments after Wang's testimony and news that OpenAI's revenue had stopped growing.
+[7:45] There were also several other stories that recently, and negatively, impacted the AI trade.
+[7:52] One, Nscale, a neocloud company, paused the construction of one of its AI data centers
+[7:59] because it could not find adequate financing.
+[8:03] Two, according to the newsletter The Information,
+[8:05] several AI infrastructure IPOs have been shelved.
+[8:09] Three, S&P put NVIDIA's credit rating on watch for a possible downgrade.
+[8:14] Four, the Fed raised rates and promised two to three more raises next year.
+[8:20] In the press conference, Warsh made it clear he means to tackle inflation,
+[8:25] and the fixed income markets have been walking away from AI.
+[8:29] Warsh has turned that into a sprint.
+[8:31] For those of you who have video, I am putting on the screen the performance of the S&P, NASDAQ,
+[8:38] and all 11 sectors of the S&P quarter to date as of last Friday,
+[8:43] and year to date also as of last Friday.
+[8:46] For those of you who are listening via audio, I'll provide a lot of numbers.
+[8:50] With respect to the overall market, quarter to date as of last Friday,
+[8:54] the S&P is down 8% and NASDAQ is down 12%.
+[8:58] These declines, as I said before, have almost wiped out the gains for the year,
+[9:01] with the S&P up 3% and NASDAQ up 1% for the year, also as of last Friday.
+[9:08] Now let's dig down into the individual sectors.
+[9:11] Normally, when I do these quarterly reviews, and I do them every quarter,
+[9:15] I start with the sectors that perform the best and work my way down.
+[9:19] Not this time.
+[9:21] This was a big correction, so we need to understand which sectors and stocks caused the correction.
+[9:26] So let's start with the worst-performing sector for the quarter, Infotech.
+[9:31] Now, Infotech was up 28% for the year on September 30th.
+[9:38] At that time, the only better-performing sector was energy.
+[9:42] Now, Infotech is up only 2% for the year because it declined 20% during the quarter.
+[9:48] Infotech was the worst-performing sector in the S&P for the quarter,
+[9:52] and the breakdown of why Infotech was down 20% is a perfect example of how,
+[9:59] during a correction, investors not only flock to safety sectors,
+[10:03] but they also buy safety sectors within non-safety sectors.
+[10:07] That is why Accenture and Motorola Solutions were up 30% and 23% respectively.
+[10:15] Both companies are what you would call steady-eddy companies that are really not part of the AI story at all.
+[10:22] On the negative side, and boy, were there a lot of negatives,
+[10:26] the AI-related companies saw carnage.
+[10:29] Supermicro and Dell provide servers to AI data centers.
+[10:33] They were down over 40%.
+[10:35] LAM Research manufactures semiconductor processing equipment used in the making of integrated circuits.
+[10:43] It was down 45%.
+[10:44] NVIDIA was down 44%.
+[10:46] I want to spend a little time on service now, which was down 44%,
+[10:50] but its decline has a different twist.
+[10:53] Since the summer of 2025, the entire software group has suffered from the SaaSpocalypse.
+[10:59] The theory that AI can create software cheaper and will kill the existing software companies.
+[11:05] The one exception to this theory has been cybersecurity,
+[11:08] because the mischievousness of AI means cybersecurity, software, is needed even more.
+[11:15] Anyway, ServiceNow is an excellent software company.
+[11:18] But at times, the SaaSpocalypse has hit it hard.
+[11:21] This summer, however, software stocks in general, and ServiceNow in particular, rallied as investors
+[11:28] started to realize that while AI may create software cheaper, many software companies are deeply
+[11:34] entrenched into enterprises, and it is difficult to dislodge them.
+[11:38] To give you an idea of what has happened to ServiceNow's stock price, let's go back to the end of January
+[11:43] 2025, when the stock was $234.
+[11:47] The SaaSpocalypse thesis started to get attention in the summer of 2025,
+[11:52] and the group bottomed in May 2026.
+[11:56] In May 2026, ServiceNow's stock price was 90.
+[12:00] That's quite a comedown.
+[12:01] And then some investors began to think that maybe the SaaSpocalypse thesis was overblown.
+[12:05] And ServiceNow, with other software stocks, rallied.
+[12:08] ServiceNow rallied to 157 by mid-October 2026.
+[12:13] But the market did not like ServiceNow's September quarter earnings report.
+[12:17] The problem was that ServiceNow provided muted 4Q guidance for current remaining performance
+[12:23] obligations, think backlog, of growth of 18.5% versus a consensus estimate of 19.7% and
+[12:31] versus 21% in the third quarter.
+[12:34] This points to a sharp deceleration in future revenue.
+[12:39] And those weak backlog projections brought back the SaaSpocalypse fears.
+[12:43] And today's ServiceNow is around 80.
+[12:45] So why do I keep coming back to the impact of AI on software beyond the word SaaSpocalypse?
+[12:51] Because I think it's a very useful indicator of the disruptive impact AI will have on other
+[12:56] industries, and specifically disruption to moats and pricing.
+[13:00] While about 65% of the S&P is composed of AI and adjacent companies, 35% is not driven
+[13:08] by AI, but will be impacted by the technology.
+[13:12] As AI adoption increases across all industries over the next few years, figuring out which companies
+[13:18] will integrate AI and maintain and grow their franchises, and which will be humbled by AI,
+[13:25] will be the ongoing stock picking challenge in addition to measuring the companies responsible
+[13:30] for the build out of AI.
+[13:33] Let's move on to the next sector.
+[13:34] The second worst performing sector was communication services.
+[13:38] For the quarter, comp services was down 12% for the quarter and down 9% for the year.
+[13:43] There are many iconic companies in comp services, and most of them did badly.
+[13:47] So for the quarter, Google, get this, Google was the worst performing stock in the entire
+[13:51] sector, down 22%, and also important because it heralds the future as AI becomes integrated
+[13:58] into how we Google things.
+[14:00] Google was down with the tech correction, but also because of weak search revenue results
+[14:05] for the third quarter.
+[14:07] In the first quarter, Google's search revenue growth was 19%, but in the third quarter, it
+[14:13] was only 12%.
+[14:14] Investors have been fearing that AI search would eventually eat into Google search.
+[14:20] So why is that bad?
+[14:21] Well, because Google has a monopoly on search, but is just one of many in AI search.
+[14:27] The slowdown in Google search revenue growth could be because AI is finally eating into
+[14:33] search.
+[14:34] Google will now have to share ad revenue in the search function with all of its competitors,
+[14:39] as opposed to its current monopoly.
+[14:41] The Google dominance of ad revenue is an example of a company with seemingly impenetrable moats
+[14:47] becoming humbled by AI technology.
+[14:51] The entire approach to search has shifted, and the ad revenue complex is in the beginnings,
+[14:57] I think, of a major adjustment.
+[15:00] Netflix was down 11% because its growth is clearly slowing.
+[15:04] Sports is the holy grail, and the need to participate motivated Netflix to compete as aggressively
+[15:10] as necessary to win the World Cup franchise rights to stream in the 2030 and 2034 games.
+[15:17] Time will tell if that will turn the tide of customers tuning Netflix out.
+[15:22] The stock jumped 4% on the announcement, but gave it back the next day.
+[15:26] Meta was down 5% because of general AI fears.
+[15:28] And AT&T and T-Mobile were down 3% to 8% because of what I call the telepocalypse.
+[15:36] This is the fear that Elon Musk is going to create a fourth mobile service in the United States.
+[15:41] In a recent interview that we did with Craig Moffitt and Michael Nathanson of Moffitt Nathanson,
+[15:47] we discussed this at length.
+[15:49] Craig Moffitt's view is that this risk is way overblown because the CapEx required to make
+[15:55] a fourth network is enormous, and he thinks it is not worth the investment.
+[16:00] He may very well be right, but investors in the bearish fourth quarter were not waiting to find out.
+[16:06] On the positive side, there were stocks that did well in infotech and other techie sectors,
+[16:11] and they were the non-AI steady-eddy companies.
+[16:14] Within ComServices, it was Charter was up 58%, Disney was up 26%, Omnicom was up 22%, Comcast was up 21%.
+[16:23] Why did these ugly duckling stocks become the bells of the fourth quarter ball?
+[16:28] Because massive reallocation turbocharged selling of AI names in the fourth quarter.
+[16:34] The flip side of the trade for funds required to be fully invested was to seek out these steady-eddies as a safe harbor.
+[16:41] Moving on.
+[16:43] Energy sector was down 5% for the quarter, but it is still the best-performing sector for the year, up 31%.
+[16:48] Why was the sector down this quarter?
+[16:50] Well, energy stocks are highly correlated to oil prices and to the dollar.
+[16:54] The dollar strengthened when wars tightened, and oil prices dropped this quarter.
+[16:58] Let me explain.
+[16:59] A stronger dollar means a rotation into U.S. treasuries and out of riskier trades, like oil.
+[17:04] Also, oil is bought and sold in dollars.
+[17:07] A stronger dollar leads to less demand as global buyers seek to offset the currency expense in purchasing crude.
+[17:13] Industrials were the fourth worst-performing sector, down 2% for the quarter, but up 5% for the year.
+[17:19] The stocks that did well, again, were the steady-eddy non-AI plays.
+[17:23] So Equifax and Verisk Analytics were both up 25%.
+[17:28] Plus, the worst-performing industrial stocks were those that are AI-related plays.
+[17:34] Vertiv was down 29% as it provides cooling technology to AI data centers.
+[17:39] GE Vernova was down 28%, and the company manufactures gas turbines that create electricity for utilities.
+[17:46] GE Vernova is up 3.5% year-to-date, but down 40% from its peak.
+[17:53] AI data center construction has turbocharged its orders, and profit-taking drove the fourth quarter 20% decline.
+[18:00] Finally, Eaton is an electrification company where about 25% of its business is involved in AI data center construction.
+[18:08] Its fourth quarter and end-of-year charts are eerily similar to GE Vernova.
+[18:13] Moving on to financials, fifth worst-performing sector, up 1% for the quarter, but down 1% for the year.
+[18:20] Within financials, property and casualty companies and traditional trading exchanges are viewed as safety plays.
+[18:27] That's why CBOE, Marsh Mac, and Willis Towers Watson were up 22% to 36%.
+[18:34] Among the worst-performing stocks were traditional large investment banks and large regional banks for two reasons.
+[18:40] First, with the Fed raising rates, there is a growing fear of a recession.
+[18:44] Second, the large banks have helped fund the AI story.
+[18:48] Morgan Stanley Bank of America and Citigroup were down 14% to 17%.
+[18:52] Now let's turn to the two best-performing sectors for the quarter, consumer staples and healthcare.
+[18:58] These are, by definition, safety groups.
+[19:00] Consumer staples has underperformed for years, but this quarter was up 11% and it is up 16% for the year.
+[19:09] Well done.
+[19:10] What did well?
+[19:11] Clorox.
+[19:12] Clorox was up 40% and Walmart was up 19%.
+[19:16] Healthcare was up 6% for the quarter and is up 16% for the year.
+[19:21] What did well?
+[19:22] Regeneron was up 37% and Idex Labs was up 36%.
+[19:26] The lesson here is that sometimes stocks and or sectors move because investors are reallocating and not picking stocks.
+[19:35] The question is how much of this dramatic fourth quarter rotation is a change in how investors are perceiving long-term fundamentals, which will carry over to 2027,
+[19:46] and how much is short-term profit-taking or just short-term panic, which means a pile back into AI with a risk-on, rosier approach as the new year begins.
+[19:58] It's important to remember that while fund managers are judged day-to-day, it's the report card on 1231 of each year that tells the tale for their future.
+[20:07] Making the right call in the fourth quarter is part of the battle.
+[20:11] Figuring out how much of the decline is justified and how much is oversold is the real challenge.
+[20:16] It is definitely the case that the infotech and communication services sectors were down this quarter for fundamental reasons.
+[20:24] For 2027, investors are sincerely worried that the AI narrative is in trouble.
+[20:28] But no one, and I mean no one, woke up one morning this quarter and said to themselves that the fundamentals of Clorox or CBOE or Willis Towers Watson or even Walmart had all of a sudden improved.
+[20:41] Not at all.
+[20:42] Instead, investors sold their tech stocks for fundamental reasons and played hide-and-seek by looking for places to hide.
+[20:48] They found great hiding places in safety sectors and safety stocks.
+[20:52] For 2027, the challenge is, will they come out of their hiding places back to the gaming table of AI or not?
+[21:00] The fundamentals of AI are slowing.
+[21:03] That much I think we can all agree on.
+[21:05] But is AI slowing down just so much that irresponsible behavior is curtailed?
+[21:09] Maybe.
+[21:10] It's been my position since the political blue wave that a slowdown, an AI data center build-out of 20% to 30% wouldn't be so bad.
+[21:19] There are plenty of people who disagree with me.
+[21:21] There is a tipping point.
+[21:23] Slow too much, and the whole economy slides into a recession and it won't be pretty.
+[21:27] Slow too little, and the market exhibits more of the same frantic trading.
+[21:32] There are also all of the extenuating circumstances to consider, including the war with Iran and oil prices, Ukraine, and Putin's ambitions with a lame-duck president and how tight will Warsh tighten.
+[21:44] And will Warsh's tightening cause inflation and oil prices to come down, which will help the consumer?
+[21:51] What is clear is that the bottom 70% of the population are living paycheck to paycheck and debt payment to debt payment.
+[21:58] As Meredith Whitney in our interview explained so clearly, it's really expensive to be poor because of being between a rock and a hard place.
+[22:07] Bills need to be paid on time in order to avoid late fees.
+[22:11] But getting liquidity is very expensive.
+[22:14] Borrowing against a paycheck to get cash or ratcheting up your buy now, pay later, or even worse, taking out a home equity line, which could cost you your house, are all very expensive ways to stay on top of bill payments.
+[22:28] A recession would lead to job loss, which would lead to a consumer crisis.
+[22:34] It's not inconceivable that a credit crunch due to slower AI leads us into a recession and a consumer crisis drives us deeper.
+[22:42] What's it going to take to avoid all of this?
+[22:45] Most of the data centers need to be built.
+[22:48] And now for the mailbag.
+[22:49] One mailbag to end the year.
+[22:51] One viewer brought up the topic of credit default swaps and wanted to know how he could buy them.
+[22:56] And the simple answer is that unless you are a very super wealthy person, you can't.
+[23:03] Let me explain.
+[23:04] Let's first start with what exactly is a credit default swap.
+[23:08] Simplistically, it's a form of insurance where you are betting that something really bad is going to happen to a company in the form of its debt.
+[23:16] Suppose you are very negative about CoreWeave, like me, and its leverage.
+[23:21] And you think the company could eventually go bankrupt.
+[23:25] I actually do think that.
+[23:26] If you could, you might buy a credit default swap on CoreWeave's debt.
+[23:31] Now, the way the transaction would work is you would call a Wall Street firm, say Goldman Sachs,
+[23:37] and say to them that you want to buy $100 million worth of a credit default swap on CoreWeave's debt for five years.
+[23:45] Now, let's imagine you did this many months ago when CoreWeave's debt was at par.
+[23:50] Goldman will say to you back then that the credit default swap will cost you 300 basis points per year or 3% per year.
+[23:59] Now, I just made that price up, but I think I'm pretty close to what it probably was back then.
+[24:04] What does that mean?
+[24:05] That means that you will pay Goldman 3% times $100 million, which is $3 million per year, to Goldman Sachs, and you do that for five years.
+[24:15] I'm oversimplifying, but if CoreWeave goes bankrupt during those five years, Goldman writes you a check for $100 million.
+[24:22] Notice, and this is key, that this entire transaction does not take place in any exchange.
+[24:28] It's just a deal between you and Goldman, and it's a zero-sum game.
+[24:35] You pay 300 basis points to Goldman for five years.
+[24:38] They pocket 300 basis points for five years.
+[24:41] If you stay in the position for five years and nothing happens, you are out $3 million times five years equals $15 million.
+[24:49] If you win, Goldman loses.
+[24:51] If Goldman wins, you lose.
+[24:54] To enter into this transaction, Goldman has to make sure that you can pay.
+[25:00] This is not like buying a stock where you buy it and the transaction is over.
+[25:04] You are obligated to pay $3 million for five years.
+[25:07] So to do so, you have to enter into what is called an ISDA agreement with Goldman.
+[25:12] But before Goldman signs on, they are going to check you out to make sure you have the balance sheet to easily pay the $3 million per year.
+[25:20] Goldman is only going to sign an ISDA with someone they are sure can pay, and that is generally not an individual.
+[25:27] Just FYI, pre-GFC, I bought credit default swaps on varied kinds of subprime securitizations.
+[25:33] We signed ISDA agreements with several firms, and we could do so because we were a hedge fund that was part of a much larger company.
+[25:41] This week on Monday, December 14, we released an interview with recurring guest Rob Oliver, who covers software for Baird.
+[25:48] The software sector is in turmoil, and we discussed why and where there are opportunities.
+[25:54] If hearing about software is starting to feel repetitive, it's worth looking at software as the canary in the coal mine.
+[26:01] As goes software, so goes all industries exposed to AI, which means almost everyone.
+[26:08] For now, it's instructive to note that software has some winners and losers,
+[26:12] and this requires a differential diagnosis, which is at the heart of stock picking.
+[26:18] For 2027, I will be looking at the companies that can survive an AI incursion through their moats,
+[26:24] because the long-term value of a company is its moat.
+[26:28] On Monday, December 21, we will post an interview with Peter Vanderslice,
+[26:32] a recently retired management consultant who is now a very active investor in AI startups.
+[26:39] Peter has enormous expertise in how enterprises manage their data
+[26:43] and provides insights into how AI is impacting those same enterprises.
+[26:48] This interview is part of our attempt to broaden our analysis of AI beyond the typical commentators,
+[26:53] so I hope you tune in.
+[26:54] I want to thank everyone for their support of our channel.
+[26:57] If you would like to join us on Premium for daily chats, a weekly bonus episode,
+[27:02] and surprises planned for 2027, sign up for our Substack subscription.
+[27:07] It's free, and the link is in the description.
+[27:10] Becoming a YouTube subscriber is also the best way to support what we do here on YouTube.
+[27:16] And please let me know the topics you'd like me to cover next year in the comments below.
+[27:21] I do genuinely read them, and your suggestions from last year are part of why this episode exists.
+[27:27] With that said, thanks for watching, and I'll see you next time.
+[27:31] I wish everyone a Merry Christmas, Happy Holiday Season, and a Happy New Year,
+[27:37] and we'll see you in the new year.
+[27:39] And that's the wrap.
+[27:41] I want to take a few minutes to talk about mental health.
+[27:44] Mental health is very important to me because it has affected my family personally,
+[27:49] and I strongly believe we all need to talk about it.
+[27:52] I'm joined today by my daughter, Dani,
+[27:55] who is the founder and head of school at The Gamut School,
+[27:59] a nonprofit school here in New York City.
+[28:01] The Gamut School is the first school where teaching emotional intelligence
+[28:05] and mental health is not an extra.
+[28:08] It's a core subject.
+[28:09] Thanks, Dad.
+[28:10] Growing up, I struggled with my own mental health.
+[28:13] I know how difficult it can be to navigate school while struggling emotionally.
+[28:18] I received the right support,
+[28:19] and Dialectical Behavior Therapy, DBT, helped me the most.
+[28:23] That's why I started The Gamut School, to help kids like me.
+[28:27] DBT teaches people tangible skills to manage their emotions,
+[28:31] navigate relationships, tolerate distress, and cope with life's challenges.
+[28:36] These are skills that I use every day.
+[28:39] And having experienced this from the perspective of a parent,
+[28:42] I know how difficult it can be to find the right resources for your child.
+[28:46] So many families struggle with emotional challenges and don't know where to turn.
+[28:51] Yes.
+[28:51] That's why I started Gamut.
+[28:53] There are so many bright and capable children whose mental health challenges
+[28:58] get in the way of their ability to succeed in a traditional school setting.
+[29:02] I created a school where students don't have to choose between prioritizing their mental health
+[29:07] or receiving a high-quality education.
+[29:10] Since opening in 2025, we've seen firsthand how transformative our approach is
+[29:16] for our students and families.
+[29:17] It bothers me that there's a stigma surrounding mental health.
+[29:21] This affects everybody.
+[29:23] The more openly we talk about it, the easier it will become for people to seek help.
+[29:28] Part of our mission at Gamut is to raise awareness about mental health and DBT
+[29:32] and change the way we all think about supporting children in schools.
+[29:37] You know, I have received some comments asking me what causes I support.
+[29:40] So in the spirit of the holiday season and December being the month of giving,
+[29:45] we'd like to ask our playbook audience to consider making a donation to the Gamut School.
+[29:51] Donating to the Gamut School will allow children who can't afford it
+[29:54] to receive the support and education they deserve.
+[29:57] You can learn more about the Gamut School and make a donation by using the link in the description below
+[30:02] or going to gamutschool.org forward slash support dash us.
+[30:08] That's gamutschool.org forward slash support dash us.
+[30:13] Thank you, Dad.
+[30:14] Every donation is appreciated and makes a difference.
+[30:17] This podcast is for informational purposes only and does not constitute investment advice.
+[30:30] The hosts and guests may hold positions in stocks discussed.
+[30:33] Opinions expressed on their own and not recommendations.
+[30:35] Please do your own due diligence and consult a licensed financial advisor
+[30:39] before making any investment decisions.

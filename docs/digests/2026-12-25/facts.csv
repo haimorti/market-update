@@ -1,11 +1,50 @@
 fact,value,source,checked_against,verified
-Dudley quotes (2.12; 4.12),verbatim,Bloomberg Talks audio,own full transcript (faster-whisper),yes
-US unemployment Nov 2026,4.0%,FRED UNRATE,primary,yes
-S&P 500 YTD at 2.12,+7.3% (6896.24 -> 7401.26),FRED SP500,Dudley said 'up 7%',yes
-Fed hike 9.12 to 4.00-4.25%,+25bp,FOMC statement (issue 1),primary,yes
-Dudley column 1.12 'Get a grip',teaser quote,BGOV author page,primary (first paragraph),yes
-Zabezhinsky 13.12 review content (deficit 3.3%; 185bn; 30-34bn exemptions; import-price pass-through 0.1; MSCI World +3% / EPS +26%; history stats),attributed to source,meitav.co.il weekly_review_13_12_26,primary (own read of full text),yes
-Zabezhinsky CPI forecast track record Jun-Nov 2026,MAE 0.17pp; sign 5/6,Meitav weekly reviews 12.7-13.12,CBS API price index 120010 (actual m/m),yes
-Israel CPI 12m at Nov 2026,1.4%,CBS API 120010,primary,yes
-Zabezhinsky chief economist Meitav since 2010,since 2010,meitav.co.il/alex_zabezhinky,primary,yes
-Fed funds range after 9.12,4.00-4.25%,FOMC statement,primary,yes
+S&P 500 closes 15.12/16.12/18.12/23.12,6893.46 / 6974.08 / 7301.33 / 7378.44,FRED SP500,primary (curl 25.12),yes
+S&P 500 rise from 15.12 low to 23.12,+7.0%,computed from FRED,7378.44/6893.46,yes
+S&P 500 week change 16.12->23.12,+5.8%,computed from FRED,7378.44/6974.08,yes
+Nasdaq 24.12 vs 17.12,25187.15 vs 24420.18 (+3.1%),FRED NASDAQCOM,primary,yes
+US 10Y 22.12 vs 15.12,5.02% vs 4.84%,FRED DGS10,primary,yes
+US 2Y 22.12 vs 15.12,4.85% vs 4.67%,FRED DGS2,primary,yes
+10Y breakeven 23.12 vs 17.12,2.17% vs 2.13%,FRED T10YIE,primary,yes
+HY spread 23.12 vs 16.12,3.55% vs 3.89%,FRED BAMLH0A0HYM2,primary,yes
+Brent spot 22.12 vs 15.12,$93.05 vs $83.33 (+11.7%),FRED DCOILBRENTEU,primary,yes
+USD/ILS 24.12 vs 17.12,3.309 vs 3.363 (-1.6%),BoI SDMX RER_USD_ILS,primary,yes
+PCE Nov 2026: headline m/m 0.1% y/y 3.8%; core m/m 0.2% y/y 3.4%,as stated,BEA release 23.12.2026,bea.gov text,yes
+Core PCE Oct 2026 y/y,3.3%,Yardeni QuickTakes 20.12 (citing Cleveland Fed nowcast); StockAnalysis,two secondary sources agree,yes
+Cleveland Fed nowcast for Nov core PCE y/y,3.4%,Yardeni QuickTakes 20.12,attributed,yes
+Q3 2026 GDP third estimate,4.3% saar,StockAnalysis; Yardeni (second estimate 4.3%),two sources,yes
+GDPNow Q4 as of 17.12,1.5% (from 3.1% on 1.12),Yardeni QuickTakes 20.12,attributed,yes
+Iran tanker attacks 16-17.12; Houthi claims on Saudi energy 22.12; prices eased 23.12 after Trump 'no immediate plan',as stated,Reuters via The Nation 17.12/18.12/22.12; warhistory 22.12,multiple reports,yes
+Trump-Eisenkot meeting 22.12 Mar-a-Lago; 'no immediate plan' on Iran,as stated,AP (fox19 23.12); Al-Monitor; Al Jazeera,multiple,yes
+US-China truce (Busan) extended to 10.7.2027 announced 23.12; Congress chip-curbs bill; veto hint; 15-yr Chinese car import ban,as stated,Korea Times / AFP-Yonhap 24.12,article text,yes
+Finance minister Liran Avisar Ben-Horin took office 13.12,as stated,JNS 13.12,article text,yes
+2027 revenue forecast 636.6bn NIS (+24bn vs June); budget ~720bn at 3.4% deficit; 185bn defense needs cuts/taxes,as stated,JNS 22.12 citing Calcalist,article text,yes
+Budget deadline 4.5.2027; BoI decision 4.1.2027,as stated,issue 3 facts (Ynet 145 days; BoI calendar),prior issue,yes
+Bernstein quotes (bubble; bigger than 2000; banker in town; S&P index fund warning; lost decade),verbatim,Bloomberg Talks 23.12 audio,own full transcript (faster-whisper),yes
+Yardeni: bottom 6893.46 on 15.12; 3-day +5.9% to 7301.33 biggest since Apr-2025; 6 instances since 1950 avg Dec +3.9%,as stated,Yardeni QuickTakes 18.12 and 20.12,free text,yes
+Yardeni: 7500 = +9.6% for 2026; 8500 = +13.3%; middle of the pack,as stated,Yardeni webcast post 23.12,free text,yes
+Yardeni: tech fwd earnings +78.8% ytd; fwd P/E -38.8%; Energy +33.2% ytd,as stated,Yardeni QuickTakes 21.12 (US Sectors Call),free text,yes
+Yardeni: dot plot 9 for two hikes / 8 for three; Hammack 'a few more'; Goolsbee,as stated,Yardeni QuickTakes 18.12,free text,yes
+Yardeni: oil decline -> short tightening cycle,as stated,Yardeni QuickTakes 21.12 (Central Banks Split),free text,yes
+Yardeni target history 7700 / 8400 Aug / 7900 15.9 / 7500 21.11,as stated,Yardeni QuickTakes 20.12 (Ho Ho Ho),free text,yes
+Yardeni winter break until 4.1.2027,as stated,Yardeni QuickTakes 21.12,free text,yes
+Zabezhinsky 20.12 all figures (10-15% priced; DXY +6%; S&P -6%; 0.35; 8 of 10; 1.9->1.6; 51k vs 94k; -2.3%; 41% vs 26%; ~50% imports; $53bn vs $40bn; >22% foreign since 2018; $1.4bn/q; 60 sub-sectors; 16 CBs; forecasts 2.2/0.2/-0.1/0.3/3.0),as stated,Meitav weekly review 20.12.2026,full text saved,yes
+Zabezhinsky 13.12 forecasts Dec +0.4% and 12m 2.1%,as stated,ledger rows 27 and 29 (issue 3),prior issue,yes
+Greenfeld 24.12 claims (chip curbs details; prices $35 vs ~$1; Revolut/Airbnb/DoorDash; property inv -22% / -17%; 68 of 70 cities; 41 months (host); exports +30%; chips x2; growth 4-4.5%; Hang Seng -11% CSI300 -15% HS tech ~-35%; ~90% rare earths; Brazil; ASML),as stated (attributed),Menoey HaKesef 24.12 audio,own full transcript (ivrit.ai whisper),yes
+MS Tirupattur 22.12: ~$1tn capex 2026; >$660bn financing; 8 currencies; >$1.6tn 2027; $940bn (+25%); peak 2027; FCF positive 2028; ~5yr chip financing; quote on funding costs,verbatim,Thoughts on the Market official transcript 22.12,transcript,yes
+MS Bacow/Egan 23.12: mortgage rates >7%; ~2 SD vs 25+ yrs; rates high 2027; prices hold; bank capital rules,as stated,Thoughts on the Market 23.12 (transcript and episode description),transcript,yes
+G&R Q3 commentary 21.12 claims,as stated,gorozen.com/commentaries/2026-q3 public page; subscriber email 22.12,page text,yes
+G&G ep97 claims (7688 peak 4.11; 7405 on 3.12; HY not below 3.4% and ~3.89%; NAHB 24 lowest since 2012; -6000 jobs Nov; ~70% safe-haven per NY Fed model; Brent Feb 85->90; TA125 >6% Dec; foreigners >22%; ~900m NIS week after elections; TA35 >7% TA90 4%; Q3 GDP 7.4% from 8%; ex-Nvidia 3.4%; 80% external; 10-15% priced; 'with the market'; defense 185bn; deficit ~3.3% Oct; cancellations 1820 vs 1300; 2.3% from 1.5%; 40% delivered; 4.3% (2023); 0.5% (2021); 41% vs 26%; ~21k sold Aug-Oct -17.2%; 86k inventory; red lines 3%/5%/45%/cash flow >300m -6%; 30%; P/E 17; 3.48% & 7688; IG >1%),as stated (attributed),Gilon & Gordon ep 97 audio 21.12,own full transcript (ivrit.ai whisper),yes
+S&P 500 record close Nov 2026,~7688 (4.11),G&G ep97; issue 3 market table range 6893-7689 from FRED,two sources,yes
+Constan claims (islands map; 5 poisons; 17 of 18 members; 11 sectors; churn; end-Jan slowdown; peak hawkishness quote; 70-80% touch +10%; Dalio anecdote; portfolio; age 62; issuance Google/Intel/Cerebras/Anthropic),as stated (attributed),First Principles / Excess Returns 18.12 audio,own full transcript (faster-whisper),yes
+Eisman Weekly Wrap claims (recorded 17.12 data 11.12; Q4 S&P -8% Nasdaq -12%; 6.10 +14%/+19%; Accenture +30%; infotech -20%; Nvidia -44%; Clorox +40%; Walmart +19%; Google -22% search 19%->12%; Oracle >-40% half backlog OpenAI FCF -$24.4bn; 20-30% slowdown; 70% paycheck; quotes; negative CoreWeave),as stated (attributed),Real Eisman Playbook Weekly Wrap 18.12 audio,own full transcript (faster-whisper),yes
+S&P 500 15.12 close / 23.12 close,6893.46 / 7378.44 (+7.0%),FRED SP500 via market.json,primary,yes
+Nasdaq 15.12 / 23.12,23106.43 / 25028.96 (+8.3%),FRED NASDAQCOM via market.json,primary,yes
+10Y breakeven 15.12 / 23.12,2.07% / 2.17%,FRED T10YIE via market.json,primary,yes
+HY spread 15.12 / 23.12,3.91% / 3.55%,FRED BAMLH0A0HYM2 via market.json,primary,yes
+USD/ILS 15.12 / 23.12,3.356 / 3.308 (-1.4%),BoI SDMX via market.json,primary,yes
+Oct 2026 headline PCE y/y; Cleveland nowcast Nov headline,3.8%; 3.7%,Yardeni Economic Week Ahead 20.12 (citing Cleveland Fed nowcast),attributed,yes
+Oct 2026 core PCE m/m,0.3%,Yardeni Economic Week Ahead 20.12,attributed,yes
+MS housing (Bacow/Egan 23.12): mortgage rates above 7% in 2027; home prices +1-2.5% over 12-24 months; low delinquencies,as stated,MS Thoughts on the Market 23.12 transcript,official transcript,yes
+Constan debt ceiling: fight late Q1 2027 from ~Feb; no issuance = liquidity boost; quote on 'stupidness',as stated,First Principles 18.12,own full transcript,yes
+Fed funds target range now; BoI rate now,4.00-4.25% (after 9.12 hike); 3.25%,FOMC statement 9.12 (issue 1 facts); BoI,primary,yes
